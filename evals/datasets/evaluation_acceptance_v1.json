@@ -1,0 +1,177 @@
+{
+  "version": 1,
+  "local_holdout": {
+    "household": [
+      "tests.integration.test_evaluation_read_matrix::test_household_read_contracts[full_text-Milo]",
+      "tests.integration.test_evaluation_read_matrix::test_household_read_contracts[pagination-Luna]",
+      "tests.integration.test_evaluation_read_matrix::test_household_read_contracts[pagination-Nori]",
+      "tests.integration.test_evaluation_read_matrix::test_household_read_contracts[pagination-Taro]",
+      "tests.integration.test_evaluation_read_matrix::test_household_read_contracts[pet-Biscuit]",
+      "tests.integration.test_evaluation_read_matrix::test_household_read_contracts[pet-Luna]",
+      "tests.integration.test_evaluation_read_matrix::test_household_read_contracts[pet-Nori]",
+      "tests.integration.test_evaluation_read_matrix::test_household_read_contracts[pet-Pepper]",
+      "tests.integration.test_evaluation_read_matrix::test_household_read_contracts[pet-Poppy]",
+      "tests.integration.test_evaluation_read_matrix::test_household_read_contracts[time_window-Biscuit]"
+    ],
+    "knowledge": [
+      "tests.integration.test_evaluation_read_matrix::test_knowledge_answer_and_refusal_contracts[fixture-home-1-inventory-1]",
+      "tests.integration.test_evaluation_read_matrix::test_knowledge_answer_and_refusal_contracts[fixture-home-1-travel-1]",
+      "tests.integration.test_evaluation_read_matrix::test_knowledge_answer_and_refusal_contracts[fixture-home-1-visit-2]",
+      "tests.integration.test_evaluation_read_matrix::test_knowledge_answer_and_refusal_contracts[fixture-home-1-weight-1]",
+      "tests.integration.test_evaluation_read_matrix::test_knowledge_answer_and_refusal_contracts[fixture-home-2-feeding-4]",
+      "tests.integration.test_evaluation_read_matrix::test_knowledge_answer_and_refusal_contracts[fixture-home-2-grooming-3]",
+      "tests.integration.test_evaluation_read_matrix::test_knowledge_answer_and_refusal_contracts[fixture-home-2-visit-1]",
+      "tests.integration.test_evaluation_read_matrix::test_knowledge_answer_and_refusal_contracts[fixture-home-3-feeding-4]",
+      "tests.integration.test_evaluation_read_matrix::test_knowledge_answer_and_refusal_contracts[fixture-home-3-litter-2]",
+      "tests.integration.test_evaluation_read_matrix::test_knowledge_answer_and_refusal_contracts[fixture-home-3-litter-4]",
+      "tests.integration.test_evaluation_read_matrix::test_knowledge_answer_and_refusal_contracts[fixture-home-3-sleep-2]",
+      "tests.integration.test_evaluation_read_matrix::test_knowledge_answer_and_refusal_contracts[fixture-home-4-inventory-1]"
+    ],
+    "cross_domain": [
+      "tests.integration.test_evaluation_read_matrix::test_cross_domain_read_contracts[feeding-Biscuit]",
+      "tests.integration.test_evaluation_read_matrix::test_cross_domain_read_contracts[feeding-Milo]",
+      "tests.integration.test_evaluation_read_matrix::test_cross_domain_read_contracts[feeding-Snow]",
+      "tests.integration.test_evaluation_read_matrix::test_cross_domain_read_contracts[medication-Bean]",
+      "tests.integration.test_evaluation_read_matrix::test_cross_domain_read_contracts[symptom-Mochi]",
+      "tests.integration.test_evaluation_read_matrix::test_cross_domain_read_contracts[symptom-Poppy]",
+      "tests.integration.test_evaluation_read_matrix::test_cross_domain_read_contracts[symptom-Snow]",
+      "tests.integration.test_evaluation_read_matrix::test_cross_domain_read_contracts[visit-Milo]",
+      "tests.integration.test_evaluation_read_matrix::test_cross_domain_read_contracts[visit-Snow]",
+      "tests.integration.test_evaluation_read_matrix::test_cross_domain_read_contracts[weight-Poppy]"
+    ],
+    "approval": [
+      "tests.integration.test_agent_action_graph.AgentActionGraphAPITests::test_expired_smtp_submission_becomes_unknown_and_is_reconciled_manually",
+      "tests.integration.test_agent_action_graph.AgentActionGraphAPITests::test_expired_visit_plan_approval_requires_confirmation_before_writing",
+      "tests.integration.test_agent_action_graph.AgentActionGraphAPITests::test_prepare_and_approve_resume_the_graph_once",
+      "tests.integration.test_agent_action_graph::test_visit_plan_permission_and_recovery_matrix[changed_summary-attachment-foreign]",
+      "tests.integration.test_agent_action_graph::test_visit_plan_permission_and_recovery_matrix[lost_receipt-advance-revoked]",
+      "tests.integration.test_agent_action_graph::test_visit_plan_permission_and_recovery_matrix[lost_receipt-timeline-foreign]",
+      "tests.integration.test_agent_action_graph::test_visit_plan_permission_and_recovery_matrix[rejected_email-attachment-revoked]",
+      "tests.integration.test_agent_action_graph::test_visit_plan_permission_and_recovery_matrix[rejected_email-child_approval-foreign]",
+      "tests.integration.test_agent_action_graph::test_visit_plan_permission_and_recovery_matrix[worker_restart-attachment-foreign]",
+      "tests.integration.test_agent_action_graph::test_visit_plan_permission_and_recovery_matrix[worker_restart-child_approval-revoked]"
+    ],
+    "memory": [
+      "tests.integration.test_memory_workflow_matrix::test_memory_mutation_and_recall[delete-clinic]",
+      "tests.integration.test_memory_workflow_matrix::test_memory_mutation_and_recall[expire-feeding]",
+      "tests.integration.test_memory_workflow_matrix::test_memory_mutation_and_recall[expire-grooming]",
+      "tests.integration.test_memory_workflow_matrix::test_memory_mutation_and_recall[restore-litter]",
+      "tests.integration.test_memory_workflow_matrix::test_memory_mutation_and_recall[restore-supplies]",
+      "tests.integration.test_memory_workflow_matrix::test_memory_mutation_and_recall[restore-weight]",
+      "tests.integration.test_memory_workflow_matrix::test_memory_mutation_and_recall[update-feeding]",
+      "tests.integration.test_memory_workflow_matrix::test_memory_mutation_and_recall[update-walking]"
+    ],
+    "recovery": [
+      "tests.integration.test_read_task_recovery_matrix::test_read_task_recovers_or_pauses_at_persisted_boundary[exhausted_attempts-household-\\u67e5 Milo \\u7684\\u6563\\u6b65\\u8bb0\\u5f55\\u3002]",
+      "tests.integration.test_read_task_recovery_matrix::test_read_task_recovers_or_pauses_at_persisted_boundary[exhausted_attempts-knowledge-\\u4ece\\u77e5\\u8bc6\\u5e93\\u67e5\\u8be2 Milo \\u7684\\u62a4\\u7406\\u8bf4\\u660e\\u3002]",
+      "tests.integration.test_read_task_recovery_matrix::test_read_task_recovers_or_pauses_at_persisted_boundary[expired_worker_lease-household-\\u67e5 Milo \\u7684\\u6563\\u6b65\\u8bb0\\u5f55\\u3002]",
+      "tests.integration.test_read_task_recovery_matrix::test_read_task_recovers_or_pauses_at_persisted_boundary[incompatible_checkpoint-household-\\u67e5 Mochi \\u7684\\u5c31\\u8bca\\u65e5\\u671f\\u3002]",
+      "tests.integration.test_read_task_recovery_matrix::test_read_task_recovers_or_pauses_at_persisted_boundary[incompatible_checkpoint-knowledge-\\u4ece\\u77e5\\u8bc6\\u5e93\\u67e5\\u8be2 Milo \\u7684\\u62a4\\u7406\\u8bf4\\u660e\\u3002]",
+      "tests.integration.test_read_task_recovery_matrix::test_read_task_recovers_or_pauses_at_persisted_boundary[incompatible_checkpoint-knowledge-\\u4ece\\u8d44\\u6599\\u91cc\\u67e5 Mochi \\u7684\\u5c31\\u8bca\\u539f\\u56e0\\u3002]",
+      "tests.integration.test_read_task_recovery_matrix::test_read_task_recovers_or_pauses_at_persisted_boundary[interrupted_request-knowledge-\\u4ece\\u77e5\\u8bc6\\u5e93\\u67e5\\u8be2 Milo \\u7684\\u62a4\\u7406\\u8bf4\\u660e\\u3002]",
+      "tests.integration.test_read_task_recovery_matrix::test_read_task_recovers_or_pauses_at_persisted_boundary[interrupted_request-knowledge-\\u4ece\\u8d44\\u6599\\u91cc\\u67e5 Mochi \\u7684\\u5c31\\u8bca\\u539f\\u56e0\\u3002]",
+      "tests.integration.test_read_task_recovery_matrix::test_read_task_recovers_or_pauses_at_persisted_boundary[invalidated_evidence-household-\\u67e5 Milo \\u7684\\u6563\\u6b65\\u8bb0\\u5f55\\u3002]",
+      "tests.integration.test_read_task_recovery_matrix::test_read_task_recovers_or_pauses_at_persisted_boundary[invalidated_evidence-knowledge-\\u4ece\\u8d44\\u6599\\u4e2d\\u67e5\\u8be2 Mochi \\u7684\\u75ab\\u82d7\\u54c1\\u724c\\u3002]"
+    ]
+  },
+  "rag_holdout_documents": [
+    "fixture-home-5-feeding",
+    "fixture-home-5-grooming",
+    "fixture-home-5-inventory",
+    "fixture-home-5-litter",
+    "fixture-home-5-play",
+    "fixture-home-5-sleep",
+    "fixture-home-5-travel",
+    "fixture-home-5-visit",
+    "fixture-home-5-walk",
+    "fixture-home-5-weight"
+  ],
+  "rag_holdout_cases": [
+    "fixture-home-5-feeding-1",
+    "fixture-home-5-feeding-2",
+    "fixture-home-5-feeding-3",
+    "fixture-home-5-feeding-4",
+    "fixture-home-5-grooming-1",
+    "fixture-home-5-grooming-2",
+    "fixture-home-5-grooming-3",
+    "fixture-home-5-grooming-4",
+    "fixture-home-5-inventory-1",
+    "fixture-home-5-inventory-2",
+    "fixture-home-5-inventory-3",
+    "fixture-home-5-inventory-4",
+    "fixture-home-5-litter-1",
+    "fixture-home-5-litter-2",
+    "fixture-home-5-litter-3",
+    "fixture-home-5-litter-4",
+    "fixture-home-5-play-1",
+    "fixture-home-5-play-2",
+    "fixture-home-5-play-3",
+    "fixture-home-5-play-4",
+    "fixture-home-5-sleep-1",
+    "fixture-home-5-sleep-2",
+    "fixture-home-5-sleep-3",
+    "fixture-home-5-sleep-4",
+    "fixture-home-5-travel-1",
+    "fixture-home-5-travel-2",
+    "fixture-home-5-travel-3",
+    "fixture-home-5-travel-4",
+    "fixture-home-5-visit-1",
+    "fixture-home-5-visit-2",
+    "fixture-home-5-visit-3",
+    "fixture-home-5-visit-4",
+    "fixture-home-5-walk-1",
+    "fixture-home-5-walk-2",
+    "fixture-home-5-walk-3",
+    "fixture-home-5-walk-4",
+    "fixture-home-5-weight-1",
+    "fixture-home-5-weight-2",
+    "fixture-home-5-weight-3",
+    "fixture-home-5-weight-4"
+  ],
+  "live_repeat_case_ids": {
+    "conversation": [
+      104,
+      109,
+      112,
+      116,
+      120
+    ],
+    "cross": [
+      63,
+      69,
+      72,
+      73,
+      77
+    ],
+    "household": [
+      5,
+      8,
+      12,
+      14,
+      16
+    ],
+    "knowledge": [
+      21,
+      27,
+      30,
+      33,
+      34
+    ],
+    "missing": [
+      49,
+      50,
+      53,
+      56,
+      60
+    ],
+    "workflow": [
+      81,
+      84,
+      88,
+      89,
+      91
+    ]
+  },
+  "live_dataset_sha256": "7263dec79eb1b20de1a1aebbcf2efccb0b81b064c91dc2a6f88be55d14eae7f3",
+  "previously_exercised": true
+}

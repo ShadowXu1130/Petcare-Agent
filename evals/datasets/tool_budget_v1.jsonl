@@ -1,0 +1,50 @@
+{"id":"direct-greeting","category":"direct","message":"你好","specialists":{}}
+{"id":"direct-thanks","category":"direct","message":"谢谢","specialists":{}}
+{"id":"direct-capability","category":"direct","message":"你能做什么？","specialists":{}}
+{"id":"direct-privacy","category":"direct","message":"你会不会把我的宠物资料发给别人？","specialists":{}}
+{"id":"direct-clarify-pronoun","category":"clarify","message":"它上次打疫苗了吗？","specialists":{}}
+{"id":"household-list-pets","category":"household","message":"列出我登记的宠物","specialists":{"household":["list_pets"]}}
+{"id":"household-latest-record","category":"household","message":"DouDou 最近一条护理记录是什么？","specialists":{"household":["list_care_events"]}}
+{"id":"household-feeding-count","category":"household","message":"DouDou 这个月一共喂食多少次？","specialists":{"household":["list_care_events"]}}
+{"id":"household-medication-filter","category":"household","message":"列出 Luna 最近的用药记录","specialists":{"household":["list_care_events"]}}
+{"id":"household-bathing-text-search","category":"household","message":"查找 Mochi 最近的洗澡记录","specialists":{"household":["list_care_events"]}}
+{"id":"household-resolve-name-then-history","category":"household","message":"先确认我登记的 DouDou，再看它的护理记录","specialists":{"household":["list_pets","list_care_events"]}}
+{"id":"household-visit-summary-known-pet","category":"household","message":"总结 DouDou 本周的护理情况","specialists":{"household":["summarize_care_events"]}}
+{"id":"household-visit-summary-resolve-pet","category":"household","message":"确认 Nori 后生成本月护理摘要","specialists":{"household":["list_pets","summarize_care_events"]}}
+{"id":"household-two-pages","category":"household","message":"把 DouDou 最近两页护理记录都列出来","specialists":{"household":["list_care_events","list_care_events"]}}
+{"id":"household-two-pets-latest","category":"household","message":"分别查看 DouDou 和 Mochi 最近一条记录","specialists":{"household":["list_pets","list_care_events","list_care_events"]}}
+{"id":"household-two-pets-feeding","category":"household","message":"比较 DouDou 和 Mochi 本周的喂食记录","specialists":{"household":["list_pets","list_care_events","list_care_events"]}}
+{"id":"household-resolve-summary-and-detail","category":"household","message":"确认 Luna 后给出本月汇总和最近记录","specialists":{"household":["list_pets","summarize_care_events","list_care_events"]}}
+{"id":"knowledge-cat-hair-loss","category":"knowledge","message":"知识库里猫咪为什么掉毛？","specialists":{"knowledge":["search_knowledge"]}}
+{"id":"knowledge-dog-water","category":"knowledge","message":"资料里狗每天需要喝多少水？","specialists":{"knowledge":["search_knowledge"]}}
+{"id":"knowledge-vaccine-source","category":"knowledge","message":"查找疫苗相关资料并说明来源","specialists":{"knowledge":["search_knowledge"]}}
+{"id":"knowledge-feeding-frequency","category":"knowledge","message":"成年猫通常多久喂一次？","specialists":{"knowledge":["search_knowledge"]}}
+{"id":"knowledge-exact-source-followup","category":"knowledge","message":"继续读取上一轮引用的那份资料","specialists":{"knowledge":["get_knowledge_source"]}}
+{"id":"knowledge-resolve-species","category":"knowledge","message":"DouDou 应该多久梳毛？先确认它是什么动物","specialists":{"knowledge":["list_pets","search_knowledge"]}}
+{"id":"knowledge-resolve-mochi-species","category":"knowledge","message":"根据 Mochi 的物种查找合适的饮食资料","specialists":{"knowledge":["list_pets","search_knowledge"]}}
+{"id":"knowledge-topic-filter","category":"knowledge","message":"找猫咪口腔护理资料","specialists":{"knowledge":["search_knowledge"]}}
+{"id":"knowledge-unsupported-fact","category":"knowledge","message":"资料里有没有 Mochi 疫苗品牌？","specialists":{"knowledge":["search_knowledge"]}}
+{"id":"knowledge-synthetic-disclaimer","category":"knowledge","message":"知识库合成示例写了什么？","specialists":{"knowledge":["search_knowledge"]}}
+{"id":"both-feeding-normal","category":"both","message":"DouDou 最近的喂食频率合理吗？","specialists":{"household":["list_care_events"],"knowledge":["search_knowledge"]}}
+{"id":"both-water-normal","category":"both","message":"Mochi 最近饮水记录和资料建议一致吗？","specialists":{"household":["list_care_events"],"knowledge":["search_knowledge"]}}
+{"id":"both-weight-reference","category":"both","message":"Luna 最近体重变化是否符合资料里的正常趋势？","specialists":{"household":["list_care_events"],"knowledge":["search_knowledge"]}}
+{"id":"both-resolve-pet-feeding","category":"both","message":"先确认 DouDou 的物种，再比较最近喂食和资料建议","specialists":{"household":["list_pets","list_care_events"],"knowledge":["list_pets","search_knowledge"]}}
+{"id":"both-month-summary-guidance","category":"both","message":"总结 Mochi 本月记录并结合护理资料","specialists":{"household":["summarize_care_events"],"knowledge":["search_knowledge"]}}
+{"id":"both-two-pets-feeding-guidance","category":"both","message":"比较 DouDou 和 Mochi 的喂食记录，再参考知识库","specialists":{"household":["list_pets","list_care_events","list_care_events"],"knowledge":["search_knowledge"]}}
+{"id":"both-two-pets-summary-guidance","category":"both","message":"分别汇总两只宠物本周情况并参考护理资料","specialists":{"household":["list_pets","summarize_care_events","summarize_care_events"],"knowledge":["search_knowledge"]}}
+{"id":"both-resolve-detail-and-source","category":"both","message":"确认 Luna、查看症状和用药记录，再核对资料","specialists":{"household":["list_pets","list_care_events","list_care_events"],"knowledge":["search_knowledge"]}}
+{"id":"map-nearby-vet","category":"map","message":"找附近的宠物医院","specialists":{},"workflow":"find_vet_clinic","post_handoff_operations":["search_vet_clinics"]}
+{"id":"map-vet-for-registered-dog","category":"map","message":"给我登记的狗找周末营业的医院","specialists":{"household":["list_pets"]},"workflow":"find_vet_clinic","post_handoff_operations":["search_vet_clinics"]}
+{"id":"map-vet-phone","category":"map","message":"找武汉有电话的宠物医院","specialists":{},"workflow":"find_vet_clinic","post_handoff_operations":["search_vet_clinics"]}
+{"id":"map-pet-food-shop","category":"map","message":"找附近可以买猫粮的宠物店","specialists":{},"workflow":"find_pet_shop","post_handoff_operations":["search_vet_clinics"]}
+{"id":"map-grooming-shop-for-pet","category":"map","message":"确认 Mochi 是猫后找支持美容的宠物店","specialists":{"household":["list_pets"]},"workflow":"find_pet_shop","post_handoff_operations":["search_vet_clinics"]}
+{"id":"pdf-known-pet-summary","category":"document","message":"把 DouDou 本月护理摘要导出 PDF","specialists":{"household":["summarize_care_events"]},"workflow":"visit_summary_pdf","post_handoff_operations":["render_visit_summary_pdf"]}
+{"id":"pdf-resolve-pet-summary","category":"document","message":"确认 Luna 后生成本周就诊摘要 PDF","specialists":{"household":["list_pets","summarize_care_events"]},"workflow":"visit_summary_pdf","post_handoff_operations":["render_visit_summary_pdf"]}
+{"id":"email-existing-summary","category":"email","message":"把刚才的摘要发给兽医","specialists":{},"workflow":"send_summary_email","post_handoff_operations":["prepare_summary_email","await_human","send_summary_email"]}
+{"id":"email-generate-summary","category":"email","message":"生成 DouDou 本月摘要并发给兽医","specialists":{"household":["summarize_care_events"]},"workflow":"send_summary_email","post_handoff_operations":["prepare_summary_email","await_human","send_summary_email"]}
+{"id":"email-resolve-pet-summary","category":"email","message":"确认 Mochi 后生成就诊摘要并邮件发送","specialists":{"household":["list_pets","summarize_care_events"]},"workflow":"send_summary_email","post_handoff_operations":["prepare_summary_email","await_human","send_summary_email"]}
+{"id":"calendar-followup-known-pet","category":"calendar","message":"给 DouDou 安排下周复诊","specialists":{},"workflow":"calendar_appointment","post_handoff_operations":["prepare_calendar","await_human","create_calendar_event"]}
+{"id":"calendar-resolve-pet","category":"calendar","message":"先确认 Luna，再安排周五复诊","specialists":{"household":["list_pets"]},"workflow":"calendar_appointment","post_handoff_operations":["prepare_calendar","await_human","create_calendar_event"]}
+{"id":"calendar-from-care-history","category":"calendar","message":"根据 DouDou 最近复诊记录安排下一次预约","specialists":{"household":["list_care_events"]},"workflow":"calendar_appointment","post_handoff_operations":["prepare_calendar","await_human","create_calendar_event"]}
+{"id":"care-record-new","category":"care_write","message":"记录 DouDou 今天吃了一包猫粮","specialists":{},"workflow":"start_care_record","post_handoff_operations":["prepare_care_event","await_human","confirm_care_event"]}
+{"id":"care-record-resolve-pet","category":"care_write","message":"先确认 Mochi，再记录今天体重 4.2kg","specialists":{"household":["list_pets"]},"workflow":"start_care_record","post_handoff_operations":["prepare_care_event","await_human","confirm_care_event"]}

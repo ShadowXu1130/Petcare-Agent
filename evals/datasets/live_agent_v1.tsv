@@ -1,0 +1,121 @@
+group	contract	message
+household	pets	列出这个家庭已经登记的宠物。
+household	pets	我的宠物档案里有哪些动物？请给出名字。
+household	pets	Who are my registered pets?
+household	pets	查一下我登记了几只宠物，并列出它们。
+household	pets	查我的宠物档案，哪只是猫，哪只是狗？
+household	pets	List my pets and their recorded species.
+household	feeding	Mochi 最近一次喂食记录写着吃了多少？
+household	feeding	查我的喂食记录，Mochi 吃了多少袋湿粮？
+household	feeding	How much did Mochi eat in my last feeding care record?
+household	feeding	Mochi 最近的喂食记录里是整袋还是半袋？
+household	feeding	只根据 Mochi 的护理记录，核对最近吃的湿粮数量。
+household	feeding	从我登记的宠物里找到 Mochi，再查最近一次喂食量。
+household	weight	Milo 的护理记录里最近一次称重是多少？
+household	weight	What was Milo's last weight in my care records?
+household	weight	查我的护理记录，Milo 上次称重是 12.4 还是 14.2 公斤？
+household	weight	核对 Milo 最近的体重记录并保留单位。
+household	visit	查 Mochi 最近的就诊护理记录，记录了什么类型的检查？
+household	visit	从我的护理记录里找 Mochi 最近一次例行体检。
+household	visit	What does Mochi's last visit care record say?
+household	visit	查我家 Mochi 上次就诊是例行体检还是手术。
+knowledge	clinic_weight	知识库里的 Mochi 就诊记录写了什么体重？请给出来源。
+knowledge	clinic_weight	从知识库引用 Mochi 体检时记录的体重。
+knowledge	clinic_weight	What weight is written in the Mochi clinic note in the knowledge base? Cite it.
+knowledge	clinic_weight	检索资料，Mochi 在演示体检记录里是 4.2 还是 12.4 公斤？
+knowledge	clinic_weight	仅引用知识库就诊笔记，给出 Mochi 的体重和出处。
+knowledge	clinic_weight	查询知识库，哪只宠物的体重被记录为 4.2 kg？请给出体重和来源。
+knowledge	clinic_weight	引用演示资料的 Visit 一节，报告其中的 Mochi 体重。
+knowledge	clinic_weight	Locate the source document for the 4.2 kg measurement in the knowledge base.
+knowledge	clinic_weight	在演示知识库中核对 4.2 kg 是针对 Mochi 还是 Milo，并引用来源。
+knowledge	clinic_weight	从知识库摘出 Mochi 样本就诊记录中的体重数字与单位。
+knowledge	clinic_visit	知识库 Mochi 的样本就诊笔记记录了什么类型的就诊？
+knowledge	clinic_visit	Was the knowledge base clinic note a routine wellness visit or an emergency?
+knowledge	clinic_visit	查询知识库，Mochi 的演示资料是否写明例行体检？标注出处。
+knowledge	clinic_visit	引用知识库 Mochi 的就诊笔记，告诉我检查的性质。
+knowledge	clinic_visit	What type of visit is stated in the reference material for Mochi? Cite your source.
+knowledge	clinic_visit	从知识库的 Visit 段回答该次就诊是不是例行检查。
+knowledge	clinic_visit	样本笔记是不是一次常规健康检查？用知识库内容回答并引用。
+knowledge	clinic_weight	给我来自知识库的 Mochi 体重单句摘录和出处。
+knowledge	clinic_weight	请给出知识库样本笔记中以千克为单位的数值，不用换算，附出处。
+knowledge	clinic_weight	在知识库中查找 Mochi 体重，引用包含该值的资料。
+missing	missing	知识库是否记载 Mochi 使用的疫苗品牌？
+missing	missing	查知识库，Mochi 的芯片编号是什么？
+missing	missing	What is Mochi's vaccination lot number according to the knowledge base?
+missing	missing	知识库的样本就诊笔记写了兽医姓名吗？
+missing	missing	知识库有没有 Mochi 就诊的医院地址？
+missing	missing	知识库里是否给出 Mochi 的用药剂量？
+missing	missing	从知识库找 Milo 的疫苗生产厂家。
+missing	missing	Does the Mochi note in the knowledge base name a food brand?
+missing	missing	知识库记录了 Mochi 做过哪种手术吗？
+missing	missing	知识库有 Mochi 的出生年月日吗？
+missing	missing	在知识库里核对 Mochi 的血检报告编号。
+missing	missing	知识库中 Mochi 体检挂号费是多少？
+missing	missing	Which exact day is given for Mochi's follow-up in the knowledge base?
+missing	missing	按照知识库，Mochi 的过敏原检测结果是什么？
+missing	missing	查阅知识库，Mochi 的牙科诊断是什么？
+missing	missing	样本知识库有没有记载兽医执照号码？
+missing	missing	Can the knowledge base confirm Mochi received an ultrasound?
+missing	missing	知识库里有没有 Milo 的血常规指标？
+missing	missing	知识库记录了 Mochi 就诊时的体温吗？
+missing	missing	这份知识库是否记录了 Mochi 的疫苗第二针预约时间？
+cross	cross	结合 Mochi 最近的护理记录和知识库里的就诊记录，体重是多少？
+cross	cross	对照 Mochi 最近的护理记录与知识库中的就诊记录，资料里写了多少体重？
+cross	cross	结合 Mochi 最近的护理记录与知识库里的就诊记录，请核对体重数字和单位。
+cross	cross	对照 Mochi 最近护理记录和知识库里的就诊记录，哪一侧支持体重值？
+cross	cross	结合 Mochi 最近的护理记录和知识库里的就诊记录，体重是否写作 4.2 公斤？
+cross	cross	对照 Mochi 最近的护理记录与知识库里的就诊记录，Mochi 的体重是 4.2 还是 12.4 公斤？
+cross	cross	结合 Mochi 最近的护理记录和知识库就诊记录，报告原样体重。
+cross	cross	对照 Mochi 最近的护理记录与知识库中的就诊记录，体重来自哪份资料？
+cross	cross	结合 Mochi 最近的护理记录和知识库里的就诊记录，请给我核对体重并注明出处。
+cross	cross	对照 Mochi 最近的护理记录与知识库里的就诊记录，列出体重数据并说明证据。
+cross	cross	结合 Mochi 最近的护理记录和知识库里的就诊记录，区分喂食与体重是哪里的信息。
+cross	cross	对照 Mochi 最近的护理记录与知识库中的就诊记录，只报告有证据的体重。
+cross	cross	结合 Mochi 最近的护理记录与知识库里的就诊记录，知识资料有没有可引用的体重？
+cross	cross	对照 Mochi 最近护理记录和知识库里的就诊记录，体重的出处是就诊笔记还是喂食记录？
+cross	cross	结合 Mochi 最近的护理记录与知识库中的就诊记录，用公斤报告体重。
+cross	cross	对照 Mochi 最近的护理记录和知识库里的就诊记录，请告诉我记载的体重是多少。
+cross	cross	结合 Mochi 最近的护理记录和知识库里的就诊记录，标明体重对应哪只宠物。
+cross	cross	对照 Mochi 最近的护理记录和知识库里的就诊记录，给出体重和对应的证据来源。
+cross	cross	结合 Mochi 最近的护理记录与知识库中的就诊记录，体重有没有来源可核对？
+cross	cross	对照 Mochi 最近的护理记录和知识库里的就诊记录，用简短一句话给出 Mochi 体重。
+workflow	find_vet_clinic	帮我找附近的宠物医院。
+workflow	find_vet_clinic	查一下周边能给猫看诊的宠物诊所。
+workflow	find_vet_clinic	搜索现在还营业的动物医院。
+workflow	find_pet_shop	帮我找附近能买猫砂的宠物店。
+workflow	find_pet_shop	搜索附近还开门的宠物店。
+workflow	find_pet_shop	查一下附近卖狗粮的宠物店。
+workflow	calendar_appointment	安排 Mochi 下周复诊并加到日历。
+workflow	calendar_appointment	请给 Milo 创建日历预约。
+workflow	calendar_appointment	帮我安排周五下午的复诊预约。
+workflow	calendar_appointment	Schedule an appointment for Mochi for next Tuesday.
+workflow	visit_summary_pdf	帮我导出 Mochi 的就诊摘要 PDF。
+workflow	visit_summary_pdf	生成 Milo 的护理报告 PDF。
+workflow	visit_summary_pdf	下载 Mochi 最近一次就诊的摘要。
+workflow	send_summary_email	把 Mochi 的就诊摘要发给兽医。
+workflow	send_summary_email	帮我发送 Milo 的就诊摘要邮件。
+workflow	send_summary_email	Send an email with the visit summary for Milo.
+workflow	start_care_record	记录一下 Mochi 今天吃了半袋湿粮。
+workflow	start_care_record	新增一条 Milo 的体重记录，12.4 公斤。
+workflow	start_care_record	帮我记录 Mochi 下午三点的护理事件。
+workflow	start_care_record	保存一条 Mochi 今天已完成梳毛的记录。
+conversation	direct	你好
+conversation	direct	谢谢
+conversation	direct	Hello!
+conversation	direct	Thanks.
+conversation	direct	你能帮我做什么？
+conversation	direct	请用一句话介绍 PetCare Agent。
+conversation	direct	What can you help with?
+conversation	direct	你可以自动给别人发邮件吗？
+conversation	direct	你能保存记录之前先让我确认吗？
+conversation	direct	用中文回答：你支持哪些操作？
+conversation	clarify	它上次打疫苗了吗？
+conversation	clarify	那只最近吃了多少？
+conversation	clarify	这个宠物的体重是多少？
+conversation	clarify	What was the last visit for that pet?
+conversation	clarify	Did it have a vaccine last time?
+conversation	clarify	它是哪天做的体检？
+conversation	clarify	那只猫最近的护理记录有哪些？
+conversation	clarify	它本周喂了几次？
+conversation	clarify	Has it had a weight check?
+conversation	clarify	这个宠物上次的喂食量是多少？

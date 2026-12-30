@@ -1,0 +1,5 @@
+# Agent tools
+
+This directory contains the allowlisted actions available to the agent. `CreateCareEventTool` validates and persists a confirmed event; `ListCareEventsTool` reads household-scoped care history; `SummarizeCareEventsTool` returns a factual date-bounded timeline and event-type counts, with a default 50-event and maximum 100-event timeline for model context; `ListPetsTool` reads household-scoped pet profiles; `SearchKnowledgeTool` returns household-scoped passages with citations. `ToolRegistry` validates registered tool arguments, rejects unregistered names, and records sanitized call outcomes. Read results are returned to the caller while audit logs retain only counts and IDs.
+
+Expose the smallest useful capability set. Validate arguments in application code, distinguish read-only from state-changing operations, require confirmation where defined by product policy, and make writes idempotent where possible. The chat workflow can answer recent-history questions with a read-only tool and invokes the write tool only after confirmation. Tool results reflect service/database outcomes; audit records omit raw argument values.

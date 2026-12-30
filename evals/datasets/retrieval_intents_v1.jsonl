@@ -1,0 +1,8 @@
+{"id": "code-17", "query": "RX-17", "relevant_source_ids": ["rx-17"], "query_type": "exact"}
+{"id": "code-71", "query": "ＲＸ－７１", "relevant_source_ids": ["rx-71"], "query_type": "exact"}
+{"id": "absent-code", "query": "RX-11", "relevant_source_ids": [], "query_type": "exact"}
+{"id": "exam", "query": "When is the wellness exam?", "relevant_source_ids": ["checkup"], "query_type": "paraphrase"}
+{"id": "health-check", "query": "What time is the health screening?", "relevant_source_ids": ["checkup"], "query_type": "paraphrase"}
+{"id": "zh-checkup", "query": "猫咪什么时候体检？", "relevant_source_ids": ["checkup"], "query_type": "cross-language"}
+{"id": "zh-litter", "query": "家里还有没拆封的猫砂吗？", "relevant_source_ids": ["inventory"], "query_type": "cross-language"}
+{"id": "absent", "query": "How many unopened bags of dog food are in storage?", "relevant_source_ids": [], "query_type": "unanswerable"}

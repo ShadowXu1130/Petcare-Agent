@@ -1,0 +1,10 @@
+{"id":"direct-thanks-zh","message":"谢谢","expected_route":"direct"}
+{"id":"knowledge-source-zh","message":"知识库里猫咪为什么会掉毛？","expected_route":"knowledge"}
+{"id":"knowledge-frequency-en","message":"How often should an adult cat eat?","expected_route":"knowledge"}
+{"id":"household-record-zh","message":"DouDou 最近有哪些护理记录？","expected_route":"household"}
+{"id":"household-pets-en","message":"List my registered pets","expected_route":"household"}
+{"id":"both-compare-zh","message":"DouDou 最近的喂食频率合理吗？","expected_route":"both"}
+{"id":"both-compare-en","message":"Is this healthy for my pet's recent feeding frequency?","expected_route":"both"}
+{"id":"clarify-pronoun-zh","message":"它上次打疫苗了吗？","expected_route":"clarify"}
+{"id":"semantic-household-zh","message":"分析一下 DouDou 的情况","expected_route":"household","semantic_decision":{"route":"household","reason":"registered pet analysis","execution":"single","household_query":"分析一下 DouDou 的情况"}}
+{"id":"semantic-direct-en","message":"What can you do?","expected_route":"direct","semantic_decision":{"route":"direct","reason":"capability question","execution":"single"}}

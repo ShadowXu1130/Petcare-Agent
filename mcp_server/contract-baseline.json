@@ -1,0 +1,1328 @@
+{
+  "cancel_care_event": {
+    "inputSchema": {
+      "properties": {
+        "conversation_id": {
+          "title": "Conversation Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "conversation_id"
+      ],
+      "title": "cancel_care_eventArguments",
+      "type": "object"
+    },
+    "outputSchema": {
+      "properties": {
+        "care_event_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Care Event Id"
+        },
+        "conversation_id": {
+          "title": "Conversation Id",
+          "type": "string"
+        },
+        "reply": {
+          "title": "Reply",
+          "type": "string"
+        },
+        "saved": {
+          "title": "Saved",
+          "type": "boolean"
+        },
+        "status": {
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "conversation_id",
+        "status",
+        "saved",
+        "reply"
+      ],
+      "title": "CareDecision",
+      "type": "object"
+    }
+  },
+  "confirm_care_event": {
+    "inputSchema": {
+      "properties": {
+        "conversation_id": {
+          "title": "Conversation Id",
+          "type": "string"
+        },
+        "user_confirmed": {
+          "title": "User Confirmed",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "conversation_id",
+        "user_confirmed"
+      ],
+      "title": "confirm_care_eventArguments",
+      "type": "object"
+    },
+    "outputSchema": {
+      "properties": {
+        "care_event_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Care Event Id"
+        },
+        "conversation_id": {
+          "title": "Conversation Id",
+          "type": "string"
+        },
+        "reply": {
+          "title": "Reply",
+          "type": "string"
+        },
+        "saved": {
+          "title": "Saved",
+          "type": "boolean"
+        },
+        "status": {
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "conversation_id",
+        "status",
+        "saved",
+        "reply"
+      ],
+      "title": "CareDecision",
+      "type": "object"
+    }
+  },
+  "get_knowledge_source": {
+    "inputSchema": {
+      "properties": {
+        "source_id": {
+          "title": "Source Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "source_id"
+      ],
+      "title": "get_knowledge_sourceArguments",
+      "type": "object"
+    },
+    "outputSchema": {
+      "$defs": {
+        "KnowledgeSearchHit": {
+          "additionalProperties": false,
+          "properties": {
+            "citation": {
+              "title": "Citation",
+              "type": "string"
+            },
+            "heading_path": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Heading Path",
+              "type": "array"
+            },
+            "score": {
+              "title": "Score",
+              "type": "number"
+            },
+            "source_id": {
+              "title": "Source Id",
+              "type": "string"
+            },
+            "source_type": {
+              "title": "Source Type",
+              "type": "string"
+            },
+            "source_url": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Source Url"
+            },
+            "species": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Species"
+            },
+            "text": {
+              "title": "Text",
+              "type": "string"
+            },
+            "topic": {
+              "title": "Topic",
+              "type": "string"
+            },
+            "trust_level": {
+              "title": "Trust Level",
+              "type": "string"
+            },
+            "verified_at": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Verified At"
+            }
+          },
+          "required": [
+            "citation",
+            "source_id",
+            "source_url",
+            "source_type",
+            "trust_level",
+            "verified_at",
+            "topic",
+            "species",
+            "heading_path",
+            "score",
+            "text"
+          ],
+          "title": "KnowledgeSearchHit",
+          "type": "object"
+        }
+      },
+      "properties": {
+        "results": {
+          "items": {
+            "$ref": "#/$defs/KnowledgeSearchHit"
+          },
+          "title": "Results",
+          "type": "array"
+        },
+        "truncated": {
+          "title": "Truncated",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "results",
+        "truncated"
+      ],
+      "title": "KnowledgeSourceResults",
+      "type": "object"
+    }
+  },
+  "list_care_events": {
+    "inputSchema": {
+      "$defs": {
+        "CareEventType": {
+          "enum": [
+            "feeding",
+            "medication",
+            "symptom",
+            "weight",
+            "appointment",
+            "other"
+          ],
+          "title": "CareEventType",
+          "type": "string"
+        }
+      },
+      "properties": {
+        "event_type": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CareEventType"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "include_total": {
+          "default": false,
+          "title": "Include Total",
+          "type": "boolean"
+        },
+        "limit": {
+          "default": 10,
+          "maximum": 20,
+          "minimum": 1,
+          "title": "Limit",
+          "type": "integer"
+        },
+        "occurred_after": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Occurred After"
+        },
+        "occurred_before": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Occurred Before"
+        },
+        "offset": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Offset",
+          "type": "integer"
+        },
+        "pet_name": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Pet Name"
+        },
+        "search_text": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Search Text"
+        }
+      },
+      "title": "list_care_eventsArguments",
+      "type": "object"
+    },
+    "outputSchema": {
+      "$defs": {
+        "CareEventType": {
+          "enum": [
+            "feeding",
+            "medication",
+            "symptom",
+            "weight",
+            "appointment",
+            "other"
+          ],
+          "title": "CareEventType",
+          "type": "string"
+        },
+        "CareRecord": {
+          "properties": {
+            "description": {
+              "title": "Description",
+              "type": "string"
+            },
+            "event_type": {
+              "$ref": "#/$defs/CareEventType"
+            },
+            "id": {
+              "title": "Id",
+              "type": "string"
+            },
+            "occurred_at": {
+              "title": "Occurred At",
+              "type": "string"
+            },
+            "pet_name": {
+              "title": "Pet Name",
+              "type": "string"
+            },
+            "quantity": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Quantity"
+            }
+          },
+          "required": [
+            "id",
+            "pet_name",
+            "event_type",
+            "occurred_at",
+            "description",
+            "quantity"
+          ],
+          "title": "CareRecord",
+          "type": "object"
+        },
+        "CareRecordPage": {
+          "properties": {
+            "events": {
+              "items": {
+                "$ref": "#/$defs/CareRecord"
+              },
+              "title": "Events",
+              "type": "array"
+            },
+            "has_more": {
+              "title": "Has More",
+              "type": "boolean"
+            },
+            "total_events": {
+              "title": "Total Events",
+              "type": "integer"
+            }
+          },
+          "required": [
+            "events",
+            "total_events",
+            "has_more"
+          ],
+          "title": "CareRecordPage",
+          "type": "object"
+        }
+      },
+      "properties": {
+        "result": {
+          "anyOf": [
+            {
+              "items": {
+                "$ref": "#/$defs/CareRecord"
+              },
+              "type": "array"
+            },
+            {
+              "$ref": "#/$defs/CareRecordPage"
+            }
+          ],
+          "title": "Result"
+        }
+      },
+      "required": [
+        "result"
+      ],
+      "title": "list_care_eventsOutput",
+      "type": "object"
+    }
+  },
+  "list_pets": {
+    "inputSchema": {
+      "properties": {},
+      "title": "list_petsArguments",
+      "type": "object"
+    },
+    "outputSchema": {
+      "$defs": {
+        "PetRead": {
+          "properties": {
+            "created_at": {
+              "format": "date-time",
+              "title": "Created At",
+              "type": "string"
+            },
+            "id": {
+              "title": "Id",
+              "type": "string"
+            },
+            "name": {
+              "title": "Name",
+              "type": "string"
+            },
+            "species": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Species"
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "species",
+            "created_at"
+          ],
+          "title": "PetRead",
+          "type": "object"
+        }
+      },
+      "properties": {
+        "result": {
+          "items": {
+            "$ref": "#/$defs/PetRead"
+          },
+          "title": "Result",
+          "type": "array"
+        }
+      },
+      "required": [
+        "result"
+      ],
+      "title": "list_petsOutput",
+      "type": "object"
+    }
+  },
+  "prepare_care_event": {
+    "inputSchema": {
+      "$defs": {
+        "CareEventType": {
+          "enum": [
+            "feeding",
+            "medication",
+            "symptom",
+            "weight",
+            "appointment",
+            "other"
+          ],
+          "title": "CareEventType",
+          "type": "string"
+        }
+      },
+      "properties": {
+        "description": {
+          "title": "Description",
+          "type": "string"
+        },
+        "event_type": {
+          "$ref": "#/$defs/CareEventType"
+        },
+        "occurred_at": {
+          "format": "date-time",
+          "title": "Occurred At",
+          "type": "string"
+        },
+        "pet_name": {
+          "title": "Pet Name",
+          "type": "string"
+        },
+        "quantity": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Quantity"
+        }
+      },
+      "required": [
+        "pet_name",
+        "event_type",
+        "occurred_at",
+        "description"
+      ],
+      "title": "prepare_care_eventArguments",
+      "type": "object"
+    },
+    "outputSchema": {
+      "$defs": {
+        "CareDraft": {
+          "properties": {
+            "description": {
+              "title": "Description",
+              "type": "string"
+            },
+            "event_type": {
+              "$ref": "#/$defs/CareEventType"
+            },
+            "occurred_at": {
+              "title": "Occurred At",
+              "type": "string"
+            },
+            "pet_name": {
+              "title": "Pet Name",
+              "type": "string"
+            },
+            "quantity": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Quantity"
+            }
+          },
+          "required": [
+            "pet_name",
+            "event_type",
+            "occurred_at",
+            "description",
+            "quantity"
+          ],
+          "title": "CareDraft",
+          "type": "object"
+        },
+        "CareEventType": {
+          "enum": [
+            "feeding",
+            "medication",
+            "symptom",
+            "weight",
+            "appointment",
+            "other"
+          ],
+          "title": "CareEventType",
+          "type": "string"
+        }
+      },
+      "properties": {
+        "confirmation_summary": {
+          "title": "Confirmation Summary",
+          "type": "string"
+        },
+        "conversation_id": {
+          "title": "Conversation Id",
+          "type": "string"
+        },
+        "draft": {
+          "$ref": "#/$defs/CareDraft"
+        },
+        "next_step": {
+          "title": "Next Step",
+          "type": "string"
+        },
+        "saved": {
+          "const": false,
+          "title": "Saved",
+          "type": "boolean"
+        },
+        "status": {
+          "const": "awaiting_confirmation",
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "conversation_id",
+        "status",
+        "draft",
+        "confirmation_summary",
+        "saved",
+        "next_step"
+      ],
+      "title": "PreparedCareDraft",
+      "type": "object"
+    }
+  },
+  "search_knowledge": {
+    "inputSchema": {
+      "properties": {
+        "limit": {
+          "default": 5,
+          "maximum": 20,
+          "minimum": 1,
+          "title": "Limit",
+          "type": "integer"
+        },
+        "query": {
+          "maxLength": 500,
+          "minLength": 1,
+          "title": "Query",
+          "type": "string"
+        },
+        "species": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Species"
+        },
+        "topic": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Topic"
+        }
+      },
+      "required": [
+        "query"
+      ],
+      "title": "search_knowledgeArguments",
+      "type": "object"
+    },
+    "outputSchema": {
+      "$defs": {
+        "KnowledgeSearchHit": {
+          "additionalProperties": false,
+          "properties": {
+            "citation": {
+              "title": "Citation",
+              "type": "string"
+            },
+            "heading_path": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Heading Path",
+              "type": "array"
+            },
+            "score": {
+              "title": "Score",
+              "type": "number"
+            },
+            "source_id": {
+              "title": "Source Id",
+              "type": "string"
+            },
+            "source_type": {
+              "title": "Source Type",
+              "type": "string"
+            },
+            "source_url": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Source Url"
+            },
+            "species": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Species"
+            },
+            "text": {
+              "title": "Text",
+              "type": "string"
+            },
+            "topic": {
+              "title": "Topic",
+              "type": "string"
+            },
+            "trust_level": {
+              "title": "Trust Level",
+              "type": "string"
+            },
+            "verified_at": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Verified At"
+            }
+          },
+          "required": [
+            "citation",
+            "source_id",
+            "source_url",
+            "source_type",
+            "trust_level",
+            "verified_at",
+            "topic",
+            "species",
+            "heading_path",
+            "score",
+            "text"
+          ],
+          "title": "KnowledgeSearchHit",
+          "type": "object"
+        }
+      },
+      "properties": {
+        "results": {
+          "items": {
+            "$ref": "#/$defs/KnowledgeSearchHit"
+          },
+          "title": "Results",
+          "type": "array"
+        }
+      },
+      "required": [
+        "results"
+      ],
+      "title": "KnowledgeResults",
+      "type": "object"
+    }
+  },
+  "search_vet_clinics": {
+    "inputSchema": {
+      "properties": {
+        "category": {
+          "default": "clinic",
+          "enum": [
+            "clinic",
+            "pet_shop"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "day": {
+          "default": "weekend",
+          "enum": [
+            "monday",
+            "tuesday",
+            "wednesday",
+            "thursday",
+            "friday",
+            "saturday",
+            "sunday",
+            "weekend",
+            "today",
+            "open_now",
+            "any"
+          ],
+          "title": "Day",
+          "type": "string"
+        },
+        "landmark": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Landmark"
+        },
+        "region": {
+          "title": "Region",
+          "type": "string"
+        },
+        "require_phone": {
+          "default": false,
+          "title": "Require Phone",
+          "type": "boolean"
+        },
+        "shop_need": {
+          "anyOf": [
+            {
+              "enum": [
+                "food",
+                "supplies",
+                "grooming"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Shop Need"
+        },
+        "species": {
+          "anyOf": [
+            {
+              "enum": [
+                "cat",
+                "dog"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Species"
+        }
+      },
+      "required": [
+        "region"
+      ],
+      "title": "search_vet_clinicsArguments",
+      "type": "object"
+    },
+    "outputSchema": {
+      "$defs": {
+        "MapPlace": {
+          "properties": {
+            "address": {
+              "title": "Address",
+              "type": "string"
+            },
+            "distance_m": {
+              "title": "Distance M",
+              "type": "string"
+            },
+            "field_sources": {
+              "additionalProperties": {
+                "type": "string"
+              },
+              "title": "Field Sources",
+              "type": "object"
+            },
+            "hours": {
+              "title": "Hours",
+              "type": "string"
+            },
+            "name": {
+              "title": "Name",
+              "type": "string"
+            },
+            "phone": {
+              "title": "Phone",
+              "type": "string"
+            },
+            "poi_id": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Poi Id"
+            },
+            "requested_day_reported_open": {
+              "title": "Requested Day Reported Open",
+              "type": "boolean"
+            },
+            "requested_day_status": {
+              "enum": [
+                "yes",
+                "no",
+                "unknown"
+              ],
+              "title": "Requested Day Status",
+              "type": "string"
+            },
+            "service_evidence": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Service Evidence"
+            },
+            "today_hours": {
+              "title": "Today Hours",
+              "type": "string"
+            },
+            "url": {
+              "title": "Url",
+              "type": "string"
+            },
+            "weekly_hours": {
+              "additionalProperties": {
+                "type": "string"
+              },
+              "title": "Weekly Hours",
+              "type": "object"
+            }
+          },
+          "required": [
+            "poi_id",
+            "name",
+            "address",
+            "phone",
+            "hours",
+            "weekly_hours",
+            "today_hours",
+            "distance_m",
+            "requested_day_reported_open",
+            "requested_day_status",
+            "service_evidence",
+            "url",
+            "field_sources"
+          ],
+          "title": "MapPlace",
+          "type": "object"
+        }
+      },
+      "properties": {
+        "category": {
+          "enum": [
+            "clinic",
+            "pet_shop"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "checked_at": {
+          "title": "Checked At",
+          "type": "string"
+        },
+        "day": {
+          "title": "Day",
+          "type": "string"
+        },
+        "results": {
+          "items": {
+            "$ref": "#/$defs/MapPlace"
+          },
+          "title": "Results",
+          "type": "array"
+        },
+        "source": {
+          "const": "高德地图",
+          "title": "Source",
+          "type": "string"
+        },
+        "species": {
+          "anyOf": [
+            {
+              "enum": [
+                "cat",
+                "dog"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Species"
+        },
+        "today_weekday": {
+          "title": "Today Weekday",
+          "type": "string"
+        }
+      },
+      "required": [
+        "source",
+        "checked_at",
+        "today_weekday",
+        "day",
+        "category",
+        "species",
+        "results"
+      ],
+      "title": "MapResults",
+      "type": "object"
+    }
+  },
+  "summarize_care_events": {
+    "inputSchema": {
+      "properties": {
+        "end": {
+          "format": "date-time",
+          "title": "End",
+          "type": "string"
+        },
+        "limit": {
+          "default": 50,
+          "maximum": 100,
+          "minimum": 1,
+          "title": "Limit",
+          "type": "integer"
+        },
+        "pet_name": {
+          "title": "Pet Name",
+          "type": "string"
+        },
+        "start": {
+          "format": "date-time",
+          "title": "Start",
+          "type": "string"
+        }
+      },
+      "required": [
+        "pet_name",
+        "start",
+        "end"
+      ],
+      "title": "summarize_care_eventsArguments",
+      "type": "object"
+    },
+    "outputSchema": {
+      "$defs": {
+        "CareEventRead": {
+          "properties": {
+            "created_at": {
+              "format": "date-time",
+              "title": "Created At",
+              "type": "string"
+            },
+            "description": {
+              "title": "Description",
+              "type": "string"
+            },
+            "event_type": {
+              "$ref": "#/$defs/CareEventType"
+            },
+            "id": {
+              "title": "Id",
+              "type": "string"
+            },
+            "occurred_at": {
+              "format": "date-time",
+              "title": "Occurred At",
+              "type": "string"
+            },
+            "pet_id": {
+              "title": "Pet Id",
+              "type": "string"
+            },
+            "pet_name": {
+              "title": "Pet Name",
+              "type": "string"
+            },
+            "quantity": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Quantity"
+            }
+          },
+          "required": [
+            "id",
+            "pet_id",
+            "pet_name",
+            "event_type",
+            "occurred_at",
+            "description",
+            "quantity",
+            "created_at"
+          ],
+          "title": "CareEventRead",
+          "type": "object"
+        },
+        "CareEventType": {
+          "enum": [
+            "feeding",
+            "medication",
+            "symptom",
+            "weight",
+            "appointment",
+            "other"
+          ],
+          "title": "CareEventType",
+          "type": "string"
+        },
+        "WeightFacts": {
+          "properties": {
+            "change_kg": {
+              "title": "Change Kg",
+              "type": "number"
+            },
+            "first_kg": {
+              "title": "First Kg",
+              "type": "number"
+            },
+            "last_kg": {
+              "title": "Last Kg",
+              "type": "number"
+            },
+            "max_kg": {
+              "title": "Max Kg",
+              "type": "number"
+            },
+            "measurements": {
+              "items": {
+                "$ref": "#/$defs/WeightMeasurement"
+              },
+              "title": "Measurements",
+              "type": "array"
+            },
+            "min_kg": {
+              "title": "Min Kg",
+              "type": "number"
+            },
+            "trend": {
+              "enum": [
+                "up",
+                "down",
+                "stable"
+              ],
+              "title": "Trend",
+              "type": "string"
+            }
+          },
+          "required": [
+            "first_kg",
+            "last_kg",
+            "change_kg",
+            "min_kg",
+            "max_kg",
+            "trend",
+            "measurements"
+          ],
+          "title": "WeightFacts",
+          "type": "object"
+        },
+        "WeightMeasurement": {
+          "properties": {
+            "event_id": {
+              "title": "Event Id",
+              "type": "string"
+            },
+            "kg": {
+              "title": "Kg",
+              "type": "number"
+            },
+            "occurred_at": {
+              "title": "Occurred At",
+              "type": "string"
+            }
+          },
+          "required": [
+            "event_id",
+            "occurred_at",
+            "kg"
+          ],
+          "title": "WeightMeasurement",
+          "type": "object"
+        }
+      },
+      "properties": {
+        "counts_by_type": {
+          "additionalProperties": {
+            "type": "integer"
+          },
+          "title": "Counts By Type",
+          "type": "object"
+        },
+        "end": {
+          "format": "date-time",
+          "title": "End",
+          "type": "string"
+        },
+        "events": {
+          "items": {
+            "$ref": "#/$defs/CareEventRead"
+          },
+          "title": "Events",
+          "type": "array"
+        },
+        "feeding_quantity_evidence": {
+          "additionalProperties": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "title": "Feeding Quantity Evidence",
+          "type": "object"
+        },
+        "feeding_quantity_totals": {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "title": "Feeding Quantity Totals",
+          "type": "object"
+        },
+        "manifest_sha256": {
+          "title": "Manifest Sha256",
+          "type": "string"
+        },
+        "pet_name": {
+          "title": "Pet Name",
+          "type": "string"
+        },
+        "start": {
+          "format": "date-time",
+          "title": "Start",
+          "type": "string"
+        },
+        "total_events": {
+          "title": "Total Events",
+          "type": "integer"
+        },
+        "truncated": {
+          "title": "Truncated",
+          "type": "boolean"
+        },
+        "weight_summary": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/WeightFacts"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "pet_name",
+        "start",
+        "end",
+        "total_events",
+        "counts_by_type",
+        "events",
+        "truncated",
+        "manifest_sha256"
+      ],
+      "title": "VisitSummary",
+      "type": "object"
+    }
+  }
+}

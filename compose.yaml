@@ -1,0 +1,144 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: pet_care_agent_main
+      POSTGRES_USER: petcare
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-petcare-local-dev}
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-5433}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U petcare -d pet_care_agent_main"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  pet-care-agent-migrate:
+    build: .
+    image: pet-care-agent:local
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://petcare:${POSTGRES_PASSWORD:-petcare-local-dev}@postgres:5432/pet_care_agent_main
+      PETCARE_DATABASE_BACKEND: postgresql
+    depends_on:
+      postgres:
+        condition: service_healthy
+    command: ["python", "-m", "alembic", "upgrade", "head"]
+    restart: "no"
+
+  pet-care-postgres:
+    profiles: ["postgres"]
+    build: .
+    image: pet-care-agent:local
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://petcare:${POSTGRES_PASSWORD:-petcare-local-dev}@postgres:5432/pet_care_agent_main
+      PETCARE_DATABASE_BACKEND: postgresql
+      PETCARE_DATA_DIRECTORY: /app/data
+      PETCARE_REMINDER_WORKER_MODE: disabled
+    depends_on:
+      postgres:
+        condition: service_healthy
+      pet-care-agent-migrate:
+        condition: service_completed_successfully
+    ports:
+      - "127.0.0.1:8002:8000"
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
+
+  pet-care-agent:
+    build: .
+    image: pet-care-agent:local
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://petcare:${POSTGRES_PASSWORD:-petcare-local-dev}@postgres:5432/pet_care_agent_main
+      PETCARE_DATABASE_BACKEND: postgresql
+      PETCARE_DATA_DIRECTORY: /app/data
+      PETCARE_REMINDER_WORKER_MODE: external
+    depends_on:
+      postgres:
+        condition: service_healthy
+      pet-care-agent-migrate:
+        condition: service_completed_successfully
+      pet-care-reminder-worker:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
+
+  pet-care-reminder-worker:
+    build: .
+    image: pet-care-agent:local
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://petcare:${POSTGRES_PASSWORD:-petcare-local-dev}@postgres:5432/pet_care_agent_main
+      PETCARE_DATABASE_BACKEND: postgresql
+      PETCARE_DATA_DIRECTORY: /app/data
+      PETCARE_WORKER_HEARTBEAT_PATH: /tmp/petcare-reminder-worker-heartbeat.json
+      PETCARE_WORKER_HEARTBEAT_MAX_AGE_SECONDS: "30"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      pet-care-agent-migrate:
+        condition: service_completed_successfully
+    command: ["python", "-m", "backend.app.workers.reminder_worker"]
+    healthcheck:
+      test: ["CMD", "python", "-m", "backend.app.workers.healthcheck"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+      start_period: 15s
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
+
+  pet-care-postgres-backup:
+    image: postgres:16-alpine
+    profiles: ["backup"]
+    environment:
+      PGHOST: postgres
+      PGPORT: "5432"
+      PGUSER: petcare
+      PGPASSWORD: ${POSTGRES_PASSWORD:-petcare-local-dev}
+      PGDATABASE: pet_care_agent_main
+      BACKUP_DIR: /backups
+      BACKUP_INTERVAL_SECONDS: ${POSTGRES_BACKUP_INTERVAL_SECONDS:-86400}
+      BACKUP_RETENTION_DAYS: ${POSTGRES_BACKUP_RETENTION_DAYS:-14}
+      BACKUP_RETRY_SECONDS: "300"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    command: ["sh", "/usr/local/bin/postgres-backup-loop"]
+    volumes:
+      - ./scripts/postgres_backup_loop.sh:/usr/local/bin/postgres-backup-loop:ro
+      - ./data/backups:/backups
+    restart: unless-stopped
+
+  pet-care-demo:
+    profiles: ["demo"]
+    build: .
+    image: pet-care-agent:local
+    env_file:
+      - .env
+    environment:
+      PETCARE_DATA_DIRECTORY: /app/data
+      PETCARE_DATABASE_PATH: /app/data/petcare.db
+      PETCARE_DATABASE_BACKEND: sqlite
+      PETCARE_REMINDER_WORKER_MODE: embedded
+    ports:
+      - "127.0.0.1:8001:8000"
+    volumes:
+      - ./data/demo:/app/data
+    restart: unless-stopped
+
+volumes:
+  postgres_data:

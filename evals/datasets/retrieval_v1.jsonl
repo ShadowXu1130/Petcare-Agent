@@ -1,0 +1,30 @@
+{"id":"cat-food-label-en","query":"Which food label is listed for Mochi?","relevant_source_ids":["eval-cat-profile"]}
+{"id":"cat-toy-zh","query":"Mochi 最喜欢的玩具是什么？","relevant_source_ids":["eval-cat-profile"]}
+{"id":"cat-checkup-en","query":"When is Mochi's annual checkup appointment?","relevant_source_ids":["eval-cat-visit"]}
+{"id":"cat-appointment-zh","query":"Mochi 的年度体检预约是什么时候？","relevant_source_ids":["eval-cat-visit"]}
+{"id":"dog-walk-time-en","query":"What time is Nori's weekday neighborhood walk?","relevant_source_ids":["eval-dog-routine"]}
+{"id":"dog-sunday-plan-zh","query":"Nori 星期天会去哪里？","relevant_source_ids":["eval-dog-routine"]}
+{"id":"dog-brushing-en","query":"What does the owner log say about Nori's coat?","relevant_source_ids":["eval-dog-grooming"]}
+{"id":"dog-grooming-zh","query":"Nori 的梳毛记录是什么？","relevant_source_ids":["eval-dog-grooming"]}
+{"id":"cat-topic-filter","query":"Mochi annual checkup","relevant_source_ids":["eval-cat-visit"],"filters":{"species":"cat","topic":"appointment"}}
+{"id":"dog-species-filter","query":"Sunday","relevant_source_ids":["eval-dog-routine"],"filters":{"species":"dog","topic":"routine"}}
+{"id":"avoid-cross-species","query":"Mochi household profile","relevant_source_ids":["eval-cat-profile"],"filters":{"species":"cat"}}
+{"id":"no-medical-claims","query":"Is there veterinary treatment advice in the fixture corpus?","relevant_source_ids":[]}
+{"id":"cat-inventory-zh","query":"Mochi 家里还剩什么猫用品？","relevant_source_ids":["eval-cat-inventory"]}
+{"id":"cat-sleep-en","query":"Where does Mochi nap in the afternoon?","relevant_source_ids":["eval-cat-sleep"]}
+{"id":"dog-collar-zh","query":"Nori 的项圈是什么颜色？","relevant_source_ids":["eval-dog-profile"],"filters":{"species":"dog","topic":"profile"}}
+{"id":"dog-water-en","query":"Where is Nori's stainless-steel bowl?","relevant_source_ids":["eval-dog-water"]}
+{"id":"cat-play-zh","query":"Mochi 周二晚上玩了什么？","relevant_source_ids":["eval-cat-play"]}
+{"id":"dog-training-en","query":"Which toy appears in Nori's Wednesday activity log?","relevant_source_ids":["eval-dog-training"]}
+{"id":"cat-comb-en","query":"What tool was used in Mochi's Friday coat-brushing log?","relevant_source_ids":["eval-cat-grooming"]}
+{"id":"dog-appointment-zh","query":"Nori 的美容预约在几号几点？","relevant_source_ids":["eval-dog-appointment"],"filters":{"species":"dog","topic":"appointment"}}
+{"id":"cat-litter-en","query":"When was Mochi's paper litter replaced?","relevant_source_ids":["eval-cat-litter"]}
+{"id":"dog-food-zh","query":"Nori 当前狗粮包装上的名称是什么？","relevant_source_ids":["eval-dog-food"]}
+{"id":"cat-trip-en","query":"What carrier is listed on Mochi's packing note?","relevant_source_ids":["eval-cat-travel"]}
+{"id":"dog-trip-zh","query":"Nori 出行清单里有什么牵引绳？","relevant_source_ids":["eval-dog-travel"]}
+{"id":"cat-record-keeper-en","query":"Who keeps Mochi's paper records?","relevant_source_ids":["eval-cat-caregiver"]}
+{"id":"dog-calendar-zh","query":"谁负责更新 Nori 的日历？","relevant_source_ids":["eval-dog-caregiver"]}
+{"id":"cat-box-date-en","query":"When did the cardboard box arrive for Mochi?","relevant_source_ids":["eval-cat-event-log"]}
+{"id":"dog-garden-log-zh","query":"Nori 的花园门附近记录了什么？","relevant_source_ids":["eval-dog-event-log"]}
+{"id":"unanswerable-vet-name","query":"What is the name of Mochi's veterinarian?","relevant_source_ids":[]}
+{"id":"unanswerable-food-quantity","query":"How many grams of food does Nori eat each day?","relevant_source_ids":[]}

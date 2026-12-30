@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f7f3" />
+    <title>PetCare Agent</title>
+    <link rel="stylesheet" href="/app/styles.css?v=header-alignment" />
+  </head>
+  <body>
+    <main class="layout">
+      <header class="topbar">
+        <a class="brand" href="/app/" aria-label="PetCare Agent home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none">
+              <circle cx="18" cy="20" r="5" fill="currentColor" />
+              <circle cx="9.5" cy="13" r="3" fill="currentColor" />
+              <circle cx="15.5" cy="8" r="3" fill="currentColor" />
+              <circle cx="22.5" cy="8.5" r="3" fill="currentColor" />
+              <circle cx="27" cy="14" r="3" fill="currentColor" />
+            </svg>
+          </span>
+          <span>PetCare <b>Agent</b></span>
+          <span class="connection">
+            <span class="status-dot" aria-hidden="true"></span>
+            本地助手
+          </span>
+        </a>
+        <div class="header-actions">
+          <button class="header-action" id="memory-toggle" type="button" aria-haspopup="dialog">记忆管理</button>
+          <button class="header-action" id="agent-history-toggle" type="button" aria-haspopup="dialog">会话历史</button>
+          <button class="header-action" id="pets-toggle" type="button">宠物档案</button>
+          <button class="header-action" id="care-events-toggle" type="button">护理记录</button>
+          <button class="header-action" id="visit-summary-toggle" type="button">就诊摘要</button>
+          <button class="header-action" id="knowledge-toggle" type="button">资料库</button>
+          <button class="header-action" id="reminders-toggle" type="button">提醒</button>
+        </div>
+      </header>
+      <datalist id="registered-pet-names"></datalist>
+
+      <section class="chat-shell" aria-label="宠物护理助手聊天">
+        <div class="intro" id="intro">
+          <div class="eyebrow">YOUR PET CARE, IN ONE PLACE</div>
+          <h1>今天想了解什么？</h1>
+          <p>查询宠物档案、护理记录，或搜索已导入的知识资料。</p>
+          <div class="suggestions">
+            <button type="button" class="suggestion" data-prompt="DouDou最近有哪些护理记录？">查看最近护理记录</button>
+            <button type="button" class="suggestion" data-prompt="我登记了哪些宠物？">查看我的宠物</button>
+            <button type="button" class="suggestion" data-open-care-events>浏览护理记录</button>
+            <button type="button" class="suggestion" data-open-visit-summary>准备就诊摘要</button>
+            <button type="button" class="suggestion" data-open-pets>管理宠物档案</button>
+            <button type="button" class="suggestion" data-open-knowledge>导入护理资料</button>
+            <button type="button" class="suggestion" data-prompt="知识库的合成示例里记录了什么？请说明来源。">搜索知识库示例</button>
+            <button type="button" class="suggestion" data-open-reminders>管理提醒</button>
+          </div>
+        </div>
+
+        <section class="reminder-panel" id="reminder-panel" hidden aria-labelledby="reminder-title">
+          <div class="reminder-heading">
+            <div>
+              <div class="eyebrow">GENTLE REMINDERS</div>
+              <h2 id="reminder-title">宠物提醒</h2>
+              <p>配置后台推送后，提醒会在到期时发送；仅使用本地通知时需保持此页面打开。</p>
+            </div>
+            <div class="reminder-heading-actions">
+              <button class="suggestion" id="notification-toggle" type="button">开启桌面通知</button>
+              <button class="suggestion" id="notification-test" type="button">发送测试通知</button>
+              <button class="suggestion" id="notification-disable" type="button" hidden>停用此浏览器后台提醒</button>
+              <button class="suggestion" id="reminders-close" type="button">返回聊天</button>
+            </div>
+          </div>
+          <form class="reminder-form" id="reminder-form">
+            <label>宠物名字<input id="reminder-pet" name="pet_name" list="registered-pet-names" maxlength="100" placeholder="例如：DouDou（可选已登记档案）" required /></label>
+            <label>提醒内容<input id="reminder-title-input" name="title" maxlength="200" placeholder="例如：预约年度体检" required /></label>
+            <label>提醒时间<input id="reminder-due-at" name="due_at" type="datetime-local" required /></label>
+            <label>重复频率<select id="reminder-recurrence" name="recurrence"><option value="none">仅一次</option><option value="daily">每天</option><option value="weekly">每周</option></select></label>
+            <button class="send-button" type="submit">创建提醒</button>
+          </form>
+          <div class="reminder-filter-row">
+            <label>显示宠物
+              <select id="reminder-pet-filter"><option value="">全部宠物</option></select>
+            </label>
+            <label>状态
+              <select id="reminder-status-filter">
+                <option value="all">全部待处理</option>
+                <option value="upcoming">未到期</option>
+                <option value="due">已到期</option>
+              </select>
+            </label>
+            <label>排序
+              <select id="reminder-sort">
+                <option value="asc">最早到期优先</option>
+                <option value="desc">最晚到期优先</option>
+              </select>
+            </label>
+          </div>
+          <label class="reminder-search" for="reminder-search-input">搜索提醒
+            <input id="reminder-search-input" type="search" placeholder="按宠物名或提醒内容搜索" autocomplete="off" />
+          </label>
+          <label class="reminder-cancelled-toggle"><input id="reminder-show-cancelled" type="checkbox" /> 显示已结束提醒</label>
+          <p class="reminder-summary" id="reminder-summary" aria-live="polite"></p>
+          <div class="reminder-export-row"><button class="suggestion" id="reminder-export" type="button">导出当前提醒 (.ics)</button></div>
+          <div class="reminder-feedback" id="reminder-feedback" role="status" aria-live="polite"></div>
+          <div class="reminder-list" id="reminder-list" aria-live="polite"></div>
+        </section>
+
+        <section class="visit-summary-panel" id="care-events-panel" hidden aria-labelledby="care-events-title">
+          <div class="reminder-heading">
+            <div>
+              <div class="eyebrow">CARE HISTORY</div>
+              <h2 id="care-events-title">护理记录</h2>
+              <p>查看已保存的喂食、用药、症状、体重和预约记录，可按宠物、类型和时间筛选。</p>
+            </div>
+            <button class="suggestion" id="care-events-close" type="button">返回聊天</button>
+          </div>
+          <form class="care-event-entry-form" id="care-event-entry-form">
+            <h3>新增护理记录</h3>
+            <label>宠物<select id="care-event-entry-pet" required><option value="">选择已登记宠物</option></select></label>
+            <label>记录类型<select id="care-event-entry-type" required>
+              <option value="feeding">喂食</option>
+              <option value="medication">用药</option>
+              <option value="symptom">症状</option>
+              <option value="weight">体重</option>
+              <option value="appointment">预约</option>
+              <option value="other">其他</option>
+            </select></label>
+            <label>发生时间<input id="care-event-entry-time" type="datetime-local" required /></label>
+            <label>数量或备注（可选）<input id="care-event-entry-quantity" maxlength="200" placeholder="例如：半包、2 片、4.2 kg" /></label>
+            <label class="care-event-entry-description">记录内容<input id="care-event-entry-description" maxlength="2000" placeholder="只填写观察或已发生的护理事实" required /></label>
+            <button class="send-button" id="care-event-entry-submit" type="submit">保存记录</button>
+          </form>
+          <div class="reminder-feedback" id="care-event-entry-feedback" role="status" aria-live="polite"></div>
+          <form class="visit-summary-form care-events-form" id="care-events-form">
+            <label>宠物<select id="care-events-pet"><option value="">全部宠物</option></select></label>
+            <label>记录类型<select id="care-events-type">
+              <option value="">全部类型</option>
+              <option value="feeding">喂食</option>
+              <option value="medication">用药</option>
+              <option value="symptom">症状</option>
+              <option value="weight">体重</option>
+              <option value="appointment">预约</option>
+              <option value="other">其他</option>
+            </select></label>
+            <label>开始时间<input id="care-events-start" type="datetime-local" /></label>
+            <label>结束时间<input id="care-events-end" type="datetime-local" /></label>
+            <label>关键词<input id="care-events-query" type="search" maxlength="200" placeholder="搜索记录内容或数量" /></label>
+            <label>排序<select id="care-events-sort"><option value="newest">最新优先</option><option value="oldest">最早优先</option></select></label>
+            <button class="send-button" id="care-events-submit" type="submit">筛选记录</button>
+          </form>
+          <div class="care-events-toolbar">
+            <div class="care-events-presets" aria-label="常用时间范围">
+              <button class="suggestion" type="button" data-care-events-range="7">最近 7 天</button>
+              <button class="suggestion" type="button" data-care-events-range="30">最近 30 天</button>
+              <button class="suggestion" type="button" data-care-events-range="all">全部时间</button>
+            </div>
+            <button class="suggestion" id="care-events-export" type="button">导出当前筛选结果 CSV</button>
+          </div>
+          <div class="reminder-feedback" id="care-events-feedback" role="status" aria-live="polite"></div>
+          <div class="visit-summary-events" id="care-events-list" aria-live="polite"></div>
+          <div class="care-events-pagination">
+            <button class="suggestion" id="care-events-previous" type="button" disabled>上一页</button>
+            <span id="care-events-page">第 1 页</span>
+            <button class="suggestion" id="care-events-next" type="button" disabled>下一页</button>
+          </div>
+        </section>
+
+        <section class="visit-summary-panel" id="visit-summary-panel" hidden aria-labelledby="visit-summary-title">
+          <div class="reminder-heading">
+            <div>
+              <div class="eyebrow">VETERINARY VISIT</div>
+              <h2 id="visit-summary-title">就诊记录摘要</h2>
+              <p>按时间整理已保存的护理记录和分类数量，不包含诊断或推断。</p>
+            </div>
+            <button class="suggestion" id="visit-summary-close" type="button">返回聊天</button>
+          </div>
+          <form class="visit-summary-form" id="visit-summary-form">
+            <label>宠物名字<input id="summary-pet" name="pet_name" list="registered-pet-names" maxlength="100" placeholder="例如：DouDou（可选已登记档案）" required /></label>
+            <label>开始时间<input id="summary-start" name="start" type="datetime-local" required /></label>
+            <label>结束时间<input id="summary-end" name="end" type="datetime-local" required /></label>
+            <button class="send-button" id="summary-submit" type="submit">生成摘要</button>
+          </form>
+          <div class="reminder-feedback" id="visit-summary-feedback" role="status" aria-live="polite"></div>
+          <div class="visit-summary-result" id="visit-summary-result" aria-live="polite"></div>
+        </section>
+
+        <section class="knowledge-panel" id="knowledge-panel" hidden aria-labelledby="knowledge-title">
+          <div class="reminder-heading">
+            <div>
+              <div class="eyebrow">HOUSEHOLD KNOWLEDGE</div>
+              <h2 id="knowledge-title">导入护理资料</h2>
+              <p>添加宠物护理记录或资料，之后可在聊天中按来源检索。内容仅存入当前家庭知识库。</p>
+            </div>
+            <button class="suggestion" id="knowledge-close" type="button">返回聊天</button>
+          </div>
+          <form class="knowledge-form" id="knowledge-form">
+            <label>资料 ID<input id="knowledge-source-id" name="source_id" maxlength="200" placeholder="例如：doudou-clinic-notes" required /></label>
+            <label>资料名称<input id="knowledge-title-input" name="title" maxlength="300" placeholder="例如：DouDou 年度体检记录" required /></label>
+            <label>主题<input id="knowledge-topic" name="topic" maxlength="100" placeholder="例如：visit" required /></label>
+            <label>宠物种类<input id="knowledge-species" name="species" maxlength="50" placeholder="例如：cat（可留空）" /></label>
+            <label class="knowledge-url-label">来源链接（可选）<input id="knowledge-source-url" name="source_url" type="url" maxlength="2048" placeholder="https://..." /></label>
+            <label class="knowledge-file-label">从电脑读取 Markdown / TXT 文件（可选）<input id="knowledge-file" type="file" accept=".md,.txt,text/markdown,text/plain" /></label>
+            <label class="knowledge-content-label">资料内容<textarea id="knowledge-content" name="content" rows="8" maxlength="100000" placeholder="粘贴护理资料或 Markdown 内容" required></textarea></label>
+            <button class="send-button" id="knowledge-submit" type="submit">保存到资料库</button>
+          </form>
+          <p class="knowledge-hint">同一家庭重复使用相同资料 ID 会替换该资料及其检索片段。导入内容会作为未经核实的参考资料。</p>
+          <div class="reminder-feedback" id="knowledge-feedback" role="status" aria-live="polite"></div>
+          <div class="knowledge-list" id="knowledge-list" aria-live="polite"></div>
+        </section>
+
+        <section class="pets-panel" id="pets-panel" hidden aria-labelledby="pets-title">
+          <div class="reminder-heading">
+            <div>
+              <div class="eyebrow">YOUR PETS</div>
+              <h2 id="pets-title">宠物档案</h2>
+              <p>登记宠物名字和种类，Agent 会用档案信息筛选护理资料。</p>
+            </div>
+            <button class="suggestion" id="pets-close" type="button">返回聊天</button>
+          </div>
+          <form class="pets-form" id="pets-form">
+            <label>宠物名字<input id="pet-name" name="name" maxlength="100" placeholder="例如：DouDou" required /></label>
+            <label>宠物种类<select id="pet-species" name="species" required>
+              <option value="" selected disabled>请选择</option>
+              <option value="cat">猫</option>
+              <option value="dog">狗</option>
+              <option value="rabbit">兔子</option>
+              <option value="bird">鸟</option>
+              <option value="other">其他</option>
+            </select></label>
+            <button class="send-button" id="pet-submit" type="submit">登记宠物</button>
+          </form>
+          <div class="reminder-feedback" id="pets-feedback" role="status" aria-live="polite"></div>
+          <div class="pets-list" id="pets-list" aria-live="polite"></div>
+        </section>
+
+        <div class="messages" id="messages" aria-live="polite" aria-label="聊天记录"></div>
+
+        <form class="composer" id="chat-form">
+          <label class="key-label" for="api-key">Household API key <span>仅保存在当前标签页</span></label>
+          <input id="api-key" name="api-key" type="password" autocomplete="off" spellcheck="false" placeholder="输入 X-API-Key" required />
+          <div id="agent-follow-up" hidden>
+            <span id="agent-follow-up-label"></span>
+            <button type="button" class="header-action" id="agent-new-chat">新会话</button>
+          </div>
+          <div class="message-row">
+            <textarea id="message-input" name="message" rows="1" maxlength="2000" placeholder="例如：DouDou最近有哪些护理记录？" required></textarea>
+            <button class="send-button" id="send-button" type="submit" aria-label="发送消息">
+              <span>发送</span><span aria-hidden="true">↗</span>
+            </button>
+            <button class="stop-button" id="stop-button" type="button" hidden>停止</button>
+          </div>
+          <div class="composer-foot">
+            <span>回答由 AI 生成；健康问题请咨询兽医。</span>
+            <span id="tool-status" aria-live="polite"></span>
+          </div>
+        </form>
+      </section>
+      <dialog class="agent-history" id="agent-history" aria-labelledby="agent-history-title">
+        <div class="agent-history-heading">
+          <h2 id="agent-history-title">会话历史</h2>
+          <button type="button" class="header-action" id="agent-history-refresh">刷新</button>
+          <form method="dialog">
+            <button class="header-action" autofocus>关闭</button>
+          </form>
+        </div>
+        <form id="history-search-form">
+          <label>历史关键词 <input name="q" maxlength="500" required /></label>
+          <label>起始日期 <input name="since" type="date" /></label>
+          <label>结束日期 <input name="until" type="date" /></label>
+          <button class="header-action">搜索</button>
+        </form>
+        <div id="agent-history-status" role="status"></div>
+        <div id="agent-history-list" class="agent-history-list"></div>
+      </dialog>
+      <dialog class="agent-history" id="memory-dialog" aria-labelledby="memory-title">
+        <div class="agent-history-heading">
+          <h2 id="memory-title">记忆管理</h2>
+          <form method="dialog"><button class="header-action">关闭</button></form>
+        </div>
+        <form id="memory-settings-form" class="agent-history-list">
+          <label><input type="checkbox" name="recall_enabled" /> 在对话中召回长期记忆</label>
+          <label><input type="checkbox" name="suggestions_enabled" /> 后台提取待确认记忆</label>
+          <button class="header-action" type="submit">保存记忆设置</button>
+        </form>
+        <form id="memory-search-form">
+          <label>关键词 <input name="q" maxlength="500" /></label>
+          <button class="header-action">搜索记忆</button>
+          <label><input type="checkbox" name="include_inactive" />显示已失效和到期的记忆</label>
+        </form>
+        <form id="memory-edit-form">
+          <label>类别 <input name="namespace" value="profile" maxlength="64" required /></label>
+          <label>名称 <input name="key" maxlength="128" required /></label>
+          <label>内容 <textarea name="content" maxlength="2000" required></textarea></label>
+          <label>保留天数 <input name="retention_days" type="number" min="1" max="3650" placeholder="留空则长期保留" /></label>
+          <button class="header-action">确认保存</button>
+        </form>
+        <div id="memory-status" role="status"></div>
+        <div id="memory-suggestions" class="agent-history-list"></div>
+        <div id="memory-list" class="agent-history-list"></div>
+      </dialog>
+      <footer>PetCare Agent · 本地开发版</footer>
+    </main>
+    <script src="/app/visit-summary-pdf.js" defer></script>
+    <script src="/app/vet-search-intent.js" defer></script>
+    <script src="/app/care-chat-intent.js" defer></script>
+    <script src="/app/app.js" defer></script>
+  </body>
+</html>

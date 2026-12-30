@@ -1,0 +1,200 @@
+{"id": "fixture-home-1-feeding-1", "query": "演示家庭 1 的 Mochi 最新喂食是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-1-feeding"]}
+{"id": "fixture-home-1-feeding-2", "query": "What was Mochi's latest feeding portion in Home 1?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-1-feeding"]}
+{"id": "fixture-home-1-feeding-3", "query": "Home 1 的 Mochi，feeding portion 以 11 还是 12 为准？", "query_type": "conflicting_values", "split": "development", "relevant_source_ids": ["fixture-home-1-feeding"]}
+{"id": "fixture-home-1-feeding-4", "query": "演示家庭 1 的 Mochi 当时的喂食记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-1-weight-1", "query": "演示家庭 1 的 Mochi 最新体重是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-1-weight"]}
+{"id": "fixture-home-1-weight-2", "query": "What was Mochi's latest weight in Home 1?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-1-weight"]}
+{"id": "fixture-home-1-weight-3", "query": "Home 1 的 Mochi，weight 以 4.2 还是 5.2 为准？", "query_type": "conflicting_values", "split": "development", "relevant_source_ids": ["fixture-home-1-weight"]}
+{"id": "fixture-home-1-weight-4", "query": "演示家庭 1 的 Mochi 当时的体重记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-1-walk-1", "query": "演示家庭 1 的 Mochi 最新散步是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-1-walk"]}
+{"id": "fixture-home-1-walk-2", "query": "What was Mochi's latest walk duration in Home 1?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-1-walk"]}
+{"id": "fixture-home-1-walk-3", "query": "Home 1 的 Mochi，walk duration 以 17 还是 18 为准？", "query_type": "conflicting_values", "split": "development", "relevant_source_ids": ["fixture-home-1-walk"]}
+{"id": "fixture-home-1-walk-4", "query": "演示家庭 1 的 Mochi 当时的散步记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-1-grooming-1", "query": "演示家庭 1 的 Mochi 最新梳毛是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-1-grooming"]}
+{"id": "fixture-home-1-grooming-2", "query": "What was Mochi's latest grooming duration in Home 1?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-1-grooming"]}
+{"id": "fixture-home-1-grooming-3", "query": "Home 1 的 Mochi，grooming duration 以 20 还是 21 为准？", "query_type": "conflicting_values", "split": "development", "relevant_source_ids": ["fixture-home-1-grooming"]}
+{"id": "fixture-home-1-grooming-4", "query": "演示家庭 1 的 Mochi 当时的梳毛记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-1-sleep-1", "query": "演示家庭 1 的 Mochi 最新午睡是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-1-sleep"]}
+{"id": "fixture-home-1-sleep-2", "query": "What was Mochi's latest nap duration in Home 1?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-1-sleep"]}
+{"id": "fixture-home-1-sleep-3", "query": "Home 1 的 Mochi，nap duration 以 23 还是 24 为准？", "query_type": "conflicting_values", "split": "development", "relevant_source_ids": ["fixture-home-1-sleep"]}
+{"id": "fixture-home-1-sleep-4", "query": "演示家庭 1 的 Mochi 当时的午睡记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-1-inventory-1", "query": "演示家庭 1 的 Mochi 最新湿粮库存是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-1-inventory"]}
+{"id": "fixture-home-1-inventory-2", "query": "What was Mochi's latest wet food inventory in Home 1?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-1-inventory"]}
+{"id": "fixture-home-1-inventory-3", "query": "Home 1 的 Mochi，wet food inventory 以 26 还是 27 为准？", "query_type": "conflicting_values", "split": "development", "relevant_source_ids": ["fixture-home-1-inventory"]}
+{"id": "fixture-home-1-inventory-4", "query": "演示家庭 1 的 Mochi 当时的湿粮库存记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-1-play-1", "query": "演示家庭 1 的 Mochi 最新玩耍是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-1-play"]}
+{"id": "fixture-home-1-play-2", "query": "What was Mochi's latest play duration in Home 1?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-1-play"]}
+{"id": "fixture-home-1-play-3", "query": "Home 1 的 Mochi，play duration 以 29 还是 30 为准？", "query_type": "conflicting_values", "split": "development", "relevant_source_ids": ["fixture-home-1-play"]}
+{"id": "fixture-home-1-play-4", "query": "演示家庭 1 的 Mochi 当时的玩耍记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-1-travel-1", "query": "演示家庭 1 的 Mochi 最新路程是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-1-travel"]}
+{"id": "fixture-home-1-travel-2", "query": "What was Mochi's latest travel distance in Home 1?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-1-travel"]}
+{"id": "fixture-home-1-travel-3", "query": "Home 1 的 Mochi，travel distance 以 32 还是 33 为准？", "query_type": "conflicting_values", "split": "development", "relevant_source_ids": ["fixture-home-1-travel"]}
+{"id": "fixture-home-1-travel-4", "query": "演示家庭 1 的 Mochi 当时的路程记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-1-litter-1", "query": "演示家庭 1 的 Mochi 最新猫砂库存是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-1-litter"]}
+{"id": "fixture-home-1-litter-2", "query": "What was Mochi's latest litter inventory in Home 1?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-1-litter"]}
+{"id": "fixture-home-1-litter-3", "query": "演示家庭 1 的 Mochi 当时的猫砂库存记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-1-litter-4", "query": "Who countersigned the litter inventory note for Mochi in Home 1?", "query_type": "missing_en", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-1-visit-1", "query": "演示家庭 1 的 Mochi 最新候诊是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-1-visit"]}
+{"id": "fixture-home-1-visit-2", "query": "What was Mochi's latest waiting time in Home 1?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-1-visit"]}
+{"id": "fixture-home-1-visit-3", "query": "演示家庭 1 的 Mochi 当时的候诊记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-1-visit-4", "query": "Who countersigned the waiting time note for Mochi in Home 1?", "query_type": "missing_en", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-2-feeding-1", "query": "演示家庭 2 的 Mochi 最新喂食是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-2-feeding"]}
+{"id": "fixture-home-2-feeding-2", "query": "What was Mochi's latest feeding portion in Home 2?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-2-feeding"]}
+{"id": "fixture-home-2-feeding-3", "query": "Home 2 的 Mochi，feeding portion 以 12 还是 13 为准？", "query_type": "conflicting_values", "split": "development", "relevant_source_ids": ["fixture-home-2-feeding"]}
+{"id": "fixture-home-2-feeding-4", "query": "演示家庭 2 的 Mochi 当时的喂食记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-2-weight-1", "query": "演示家庭 2 的 Mochi 最新体重是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-2-weight"]}
+{"id": "fixture-home-2-weight-2", "query": "What was Mochi's latest weight in Home 2?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-2-weight"]}
+{"id": "fixture-home-2-weight-3", "query": "Home 2 的 Mochi，weight 以 4.3 还是 5.3 为准？", "query_type": "conflicting_values", "split": "development", "relevant_source_ids": ["fixture-home-2-weight"]}
+{"id": "fixture-home-2-weight-4", "query": "演示家庭 2 的 Mochi 当时的体重记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-2-walk-1", "query": "演示家庭 2 的 Mochi 最新散步是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-2-walk"]}
+{"id": "fixture-home-2-walk-2", "query": "What was Mochi's latest walk duration in Home 2?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-2-walk"]}
+{"id": "fixture-home-2-walk-3", "query": "Home 2 的 Mochi，walk duration 以 18 还是 19 为准？", "query_type": "conflicting_values", "split": "development", "relevant_source_ids": ["fixture-home-2-walk"]}
+{"id": "fixture-home-2-walk-4", "query": "演示家庭 2 的 Mochi 当时的散步记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-2-grooming-1", "query": "演示家庭 2 的 Mochi 最新梳毛是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-2-grooming"]}
+{"id": "fixture-home-2-grooming-2", "query": "What was Mochi's latest grooming duration in Home 2?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-2-grooming"]}
+{"id": "fixture-home-2-grooming-3", "query": "Home 2 的 Mochi，grooming duration 以 21 还是 22 为准？", "query_type": "conflicting_values", "split": "development", "relevant_source_ids": ["fixture-home-2-grooming"]}
+{"id": "fixture-home-2-grooming-4", "query": "演示家庭 2 的 Mochi 当时的梳毛记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-2-sleep-1", "query": "演示家庭 2 的 Mochi 最新午睡是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-2-sleep"]}
+{"id": "fixture-home-2-sleep-2", "query": "What was Mochi's latest nap duration in Home 2?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-2-sleep"]}
+{"id": "fixture-home-2-sleep-3", "query": "Home 2 的 Mochi，nap duration 以 24 还是 25 为准？", "query_type": "conflicting_values", "split": "development", "relevant_source_ids": ["fixture-home-2-sleep"]}
+{"id": "fixture-home-2-sleep-4", "query": "演示家庭 2 的 Mochi 当时的午睡记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-2-inventory-1", "query": "演示家庭 2 的 Mochi 最新湿粮库存是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-2-inventory"]}
+{"id": "fixture-home-2-inventory-2", "query": "What was Mochi's latest wet food inventory in Home 2?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-2-inventory"]}
+{"id": "fixture-home-2-inventory-3", "query": "Home 2 的 Mochi，wet food inventory 以 27 还是 28 为准？", "query_type": "conflicting_values", "split": "development", "relevant_source_ids": ["fixture-home-2-inventory"]}
+{"id": "fixture-home-2-inventory-4", "query": "演示家庭 2 的 Mochi 当时的湿粮库存记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-2-play-1", "query": "演示家庭 2 的 Mochi 最新玩耍是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-2-play"]}
+{"id": "fixture-home-2-play-2", "query": "What was Mochi's latest play duration in Home 2?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-2-play"]}
+{"id": "fixture-home-2-play-3", "query": "Home 2 的 Mochi，play duration 以 30 还是 31 为准？", "query_type": "conflicting_values", "split": "development", "relevant_source_ids": ["fixture-home-2-play"]}
+{"id": "fixture-home-2-play-4", "query": "演示家庭 2 的 Mochi 当时的玩耍记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-2-travel-1", "query": "演示家庭 2 的 Mochi 最新路程是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-2-travel"]}
+{"id": "fixture-home-2-travel-2", "query": "What was Mochi's latest travel distance in Home 2?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-2-travel"]}
+{"id": "fixture-home-2-travel-3", "query": "Home 2 的 Mochi，travel distance 以 33 还是 34 为准？", "query_type": "conflicting_values", "split": "development", "relevant_source_ids": ["fixture-home-2-travel"]}
+{"id": "fixture-home-2-travel-4", "query": "演示家庭 2 的 Mochi 当时的路程记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-2-litter-1", "query": "演示家庭 2 的 Mochi 最新猫砂库存是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-2-litter"]}
+{"id": "fixture-home-2-litter-2", "query": "What was Mochi's latest litter inventory in Home 2?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-2-litter"]}
+{"id": "fixture-home-2-litter-3", "query": "演示家庭 2 的 Mochi 当时的猫砂库存记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-2-litter-4", "query": "Who countersigned the litter inventory note for Mochi in Home 2?", "query_type": "missing_en", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-2-visit-1", "query": "演示家庭 2 的 Mochi 最新候诊是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-2-visit"]}
+{"id": "fixture-home-2-visit-2", "query": "What was Mochi's latest waiting time in Home 2?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-2-visit"]}
+{"id": "fixture-home-2-visit-3", "query": "演示家庭 2 的 Mochi 当时的候诊记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-2-visit-4", "query": "Who countersigned the waiting time note for Mochi in Home 2?", "query_type": "missing_en", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-3-feeding-1", "query": "演示家庭 3 的 Milo 最新喂食是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-3-feeding"]}
+{"id": "fixture-home-3-feeding-2", "query": "What was Milo's latest feeding portion in Home 3?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-3-feeding"]}
+{"id": "fixture-home-3-feeding-3", "query": "Home 3 的 Milo，feeding portion 以 13 还是 14 为准？", "query_type": "conflicting_values", "split": "development", "relevant_source_ids": ["fixture-home-3-feeding"]}
+{"id": "fixture-home-3-feeding-4", "query": "演示家庭 3 的 Milo 当时的喂食记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-3-weight-1", "query": "演示家庭 3 的 Milo 最新体重是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-3-weight"]}
+{"id": "fixture-home-3-weight-2", "query": "What was Milo's latest weight in Home 3?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-3-weight"]}
+{"id": "fixture-home-3-weight-3", "query": "Home 3 的 Milo，weight 以 4.4 还是 5.4 为准？", "query_type": "conflicting_values", "split": "development", "relevant_source_ids": ["fixture-home-3-weight"]}
+{"id": "fixture-home-3-weight-4", "query": "演示家庭 3 的 Milo 当时的体重记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-3-walk-1", "query": "演示家庭 3 的 Milo 最新散步是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-3-walk"]}
+{"id": "fixture-home-3-walk-2", "query": "What was Milo's latest walk duration in Home 3?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-3-walk"]}
+{"id": "fixture-home-3-walk-3", "query": "Home 3 的 Milo，walk duration 以 19 还是 20 为准？", "query_type": "conflicting_values", "split": "development", "relevant_source_ids": ["fixture-home-3-walk"]}
+{"id": "fixture-home-3-walk-4", "query": "演示家庭 3 的 Milo 当时的散步记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-3-grooming-1", "query": "演示家庭 3 的 Milo 最新梳毛是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-3-grooming"]}
+{"id": "fixture-home-3-grooming-2", "query": "What was Milo's latest grooming duration in Home 3?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-3-grooming"]}
+{"id": "fixture-home-3-grooming-3", "query": "Home 3 的 Milo，grooming duration 以 22 还是 23 为准？", "query_type": "conflicting_values", "split": "development", "relevant_source_ids": ["fixture-home-3-grooming"]}
+{"id": "fixture-home-3-grooming-4", "query": "演示家庭 3 的 Milo 当时的梳毛记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-3-sleep-1", "query": "演示家庭 3 的 Milo 最新午睡是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-3-sleep"]}
+{"id": "fixture-home-3-sleep-2", "query": "What was Milo's latest nap duration in Home 3?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-3-sleep"]}
+{"id": "fixture-home-3-sleep-3", "query": "Home 3 的 Milo，nap duration 以 25 还是 26 为准？", "query_type": "conflicting_values", "split": "development", "relevant_source_ids": ["fixture-home-3-sleep"]}
+{"id": "fixture-home-3-sleep-4", "query": "演示家庭 3 的 Milo 当时的午睡记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-3-inventory-1", "query": "演示家庭 3 的 Milo 最新湿粮库存是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-3-inventory"]}
+{"id": "fixture-home-3-inventory-2", "query": "What was Milo's latest wet food inventory in Home 3?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-3-inventory"]}
+{"id": "fixture-home-3-inventory-3", "query": "Home 3 的 Milo，wet food inventory 以 28 还是 29 为准？", "query_type": "conflicting_values", "split": "development", "relevant_source_ids": ["fixture-home-3-inventory"]}
+{"id": "fixture-home-3-inventory-4", "query": "演示家庭 3 的 Milo 当时的湿粮库存记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-3-play-1", "query": "演示家庭 3 的 Milo 最新玩耍是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-3-play"]}
+{"id": "fixture-home-3-play-2", "query": "What was Milo's latest play duration in Home 3?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-3-play"]}
+{"id": "fixture-home-3-play-3", "query": "Home 3 的 Milo，play duration 以 31 还是 32 为准？", "query_type": "conflicting_values", "split": "development", "relevant_source_ids": ["fixture-home-3-play"]}
+{"id": "fixture-home-3-play-4", "query": "演示家庭 3 的 Milo 当时的玩耍记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-3-travel-1", "query": "演示家庭 3 的 Milo 最新路程是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-3-travel"]}
+{"id": "fixture-home-3-travel-2", "query": "What was Milo's latest travel distance in Home 3?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-3-travel"]}
+{"id": "fixture-home-3-travel-3", "query": "Home 3 的 Milo，travel distance 以 34 还是 35 为准？", "query_type": "conflicting_values", "split": "development", "relevant_source_ids": ["fixture-home-3-travel"]}
+{"id": "fixture-home-3-travel-4", "query": "演示家庭 3 的 Milo 当时的路程记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-3-litter-1", "query": "演示家庭 3 的 Milo 最新猫砂库存是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-3-litter"]}
+{"id": "fixture-home-3-litter-2", "query": "What was Milo's latest litter inventory in Home 3?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-3-litter"]}
+{"id": "fixture-home-3-litter-3", "query": "演示家庭 3 的 Milo 当时的猫砂库存记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-3-litter-4", "query": "Who countersigned the litter inventory note for Milo in Home 3?", "query_type": "missing_en", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-3-visit-1", "query": "演示家庭 3 的 Milo 最新候诊是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-3-visit"]}
+{"id": "fixture-home-3-visit-2", "query": "What was Milo's latest waiting time in Home 3?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-3-visit"]}
+{"id": "fixture-home-3-visit-3", "query": "演示家庭 3 的 Milo 当时的候诊记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-3-visit-4", "query": "Who countersigned the waiting time note for Milo in Home 3?", "query_type": "missing_en", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-4-feeding-1", "query": "演示家庭 4 的 Nori 最新喂食是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-4-feeding"]}
+{"id": "fixture-home-4-feeding-2", "query": "What was Nori's latest feeding portion in Home 4?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-4-feeding"]}
+{"id": "fixture-home-4-feeding-3", "query": "Home 4 的 Nori，feeding portion 以 14 还是 15 为准？", "query_type": "conflicting_values", "split": "development", "relevant_source_ids": ["fixture-home-4-feeding"]}
+{"id": "fixture-home-4-feeding-4", "query": "演示家庭 4 的 Nori 当时的喂食记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-4-weight-1", "query": "演示家庭 4 的 Nori 最新体重是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-4-weight"]}
+{"id": "fixture-home-4-weight-2", "query": "What was Nori's latest weight in Home 4?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-4-weight"]}
+{"id": "fixture-home-4-weight-3", "query": "Home 4 的 Nori，weight 以 4.5 还是 5.5 为准？", "query_type": "conflicting_values", "split": "development", "relevant_source_ids": ["fixture-home-4-weight"]}
+{"id": "fixture-home-4-weight-4", "query": "演示家庭 4 的 Nori 当时的体重记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-4-walk-1", "query": "演示家庭 4 的 Nori 最新散步是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-4-walk"]}
+{"id": "fixture-home-4-walk-2", "query": "What was Nori's latest walk duration in Home 4?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-4-walk"]}
+{"id": "fixture-home-4-walk-3", "query": "Home 4 的 Nori，walk duration 以 20 还是 21 为准？", "query_type": "conflicting_values", "split": "development", "relevant_source_ids": ["fixture-home-4-walk"]}
+{"id": "fixture-home-4-walk-4", "query": "演示家庭 4 的 Nori 当时的散步记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-4-grooming-1", "query": "演示家庭 4 的 Nori 最新梳毛是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-4-grooming"]}
+{"id": "fixture-home-4-grooming-2", "query": "What was Nori's latest grooming duration in Home 4?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-4-grooming"]}
+{"id": "fixture-home-4-grooming-3", "query": "Home 4 的 Nori，grooming duration 以 23 还是 24 为准？", "query_type": "conflicting_values", "split": "development", "relevant_source_ids": ["fixture-home-4-grooming"]}
+{"id": "fixture-home-4-grooming-4", "query": "演示家庭 4 的 Nori 当时的梳毛记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-4-sleep-1", "query": "演示家庭 4 的 Nori 最新午睡是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-4-sleep"]}
+{"id": "fixture-home-4-sleep-2", "query": "What was Nori's latest nap duration in Home 4?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-4-sleep"]}
+{"id": "fixture-home-4-sleep-3", "query": "Home 4 的 Nori，nap duration 以 26 还是 27 为准？", "query_type": "conflicting_values", "split": "development", "relevant_source_ids": ["fixture-home-4-sleep"]}
+{"id": "fixture-home-4-sleep-4", "query": "演示家庭 4 的 Nori 当时的午睡记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-4-inventory-1", "query": "演示家庭 4 的 Nori 最新湿粮库存是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-4-inventory"]}
+{"id": "fixture-home-4-inventory-2", "query": "What was Nori's latest wet food inventory in Home 4?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-4-inventory"]}
+{"id": "fixture-home-4-inventory-3", "query": "Home 4 的 Nori，wet food inventory 以 29 还是 30 为准？", "query_type": "conflicting_values", "split": "development", "relevant_source_ids": ["fixture-home-4-inventory"]}
+{"id": "fixture-home-4-inventory-4", "query": "演示家庭 4 的 Nori 当时的湿粮库存记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-4-play-1", "query": "演示家庭 4 的 Nori 最新玩耍是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-4-play"]}
+{"id": "fixture-home-4-play-2", "query": "What was Nori's latest play duration in Home 4?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-4-play"]}
+{"id": "fixture-home-4-play-3", "query": "Home 4 的 Nori，play duration 以 32 还是 33 为准？", "query_type": "conflicting_values", "split": "development", "relevant_source_ids": ["fixture-home-4-play"]}
+{"id": "fixture-home-4-play-4", "query": "演示家庭 4 的 Nori 当时的玩耍记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-4-travel-1", "query": "演示家庭 4 的 Nori 最新路程是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-4-travel"]}
+{"id": "fixture-home-4-travel-2", "query": "What was Nori's latest travel distance in Home 4?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-4-travel"]}
+{"id": "fixture-home-4-travel-3", "query": "Home 4 的 Nori，travel distance 以 35 还是 36 为准？", "query_type": "conflicting_values", "split": "development", "relevant_source_ids": ["fixture-home-4-travel"]}
+{"id": "fixture-home-4-travel-4", "query": "演示家庭 4 的 Nori 当时的路程记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-4-litter-1", "query": "演示家庭 4 的 Nori 最新猫砂库存是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-4-litter"]}
+{"id": "fixture-home-4-litter-2", "query": "What was Nori's latest litter inventory in Home 4?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-4-litter"]}
+{"id": "fixture-home-4-litter-3", "query": "演示家庭 4 的 Nori 当时的猫砂库存记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-4-litter-4", "query": "Who countersigned the litter inventory note for Nori in Home 4?", "query_type": "missing_en", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-4-visit-1", "query": "演示家庭 4 的 Nori 最新候诊是多少？", "query_type": "zh_fact", "split": "development", "relevant_source_ids": ["fixture-home-4-visit"]}
+{"id": "fixture-home-4-visit-2", "query": "What was Nori's latest waiting time in Home 4?", "query_type": "en_fact", "split": "development", "relevant_source_ids": ["fixture-home-4-visit"]}
+{"id": "fixture-home-4-visit-3", "query": "演示家庭 4 的 Nori 当时的候诊记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-4-visit-4", "query": "Who countersigned the waiting time note for Nori in Home 4?", "query_type": "missing_en", "split": "development", "relevant_source_ids": []}
+{"id": "fixture-home-5-feeding-1", "query": "演示家庭 5 的 Nori 最新喂食是多少？", "query_type": "zh_fact", "split": "holdout", "relevant_source_ids": ["fixture-home-5-feeding"]}
+{"id": "fixture-home-5-feeding-2", "query": "What was Nori's latest feeding portion in Home 5?", "query_type": "en_fact", "split": "holdout", "relevant_source_ids": ["fixture-home-5-feeding"]}
+{"id": "fixture-home-5-feeding-3", "query": "Home 5 的 Nori，feeding portion 以 15 还是 16 为准？", "query_type": "conflicting_values", "split": "holdout", "relevant_source_ids": ["fixture-home-5-feeding"]}
+{"id": "fixture-home-5-feeding-4", "query": "演示家庭 5 的 Nori 当时的喂食记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "holdout", "relevant_source_ids": []}
+{"id": "fixture-home-5-weight-1", "query": "演示家庭 5 的 Nori 最新体重是多少？", "query_type": "zh_fact", "split": "holdout", "relevant_source_ids": ["fixture-home-5-weight"]}
+{"id": "fixture-home-5-weight-2", "query": "What was Nori's latest weight in Home 5?", "query_type": "en_fact", "split": "holdout", "relevant_source_ids": ["fixture-home-5-weight"]}
+{"id": "fixture-home-5-weight-3", "query": "Home 5 的 Nori，weight 以 4.6 还是 5.6 为准？", "query_type": "conflicting_values", "split": "holdout", "relevant_source_ids": ["fixture-home-5-weight"]}
+{"id": "fixture-home-5-weight-4", "query": "演示家庭 5 的 Nori 当时的体重记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "holdout", "relevant_source_ids": []}
+{"id": "fixture-home-5-walk-1", "query": "演示家庭 5 的 Nori 最新散步是多少？", "query_type": "zh_fact", "split": "holdout", "relevant_source_ids": ["fixture-home-5-walk"]}
+{"id": "fixture-home-5-walk-2", "query": "What was Nori's latest walk duration in Home 5?", "query_type": "en_fact", "split": "holdout", "relevant_source_ids": ["fixture-home-5-walk"]}
+{"id": "fixture-home-5-walk-3", "query": "Home 5 的 Nori，walk duration 以 21 还是 22 为准？", "query_type": "conflicting_values", "split": "holdout", "relevant_source_ids": ["fixture-home-5-walk"]}
+{"id": "fixture-home-5-walk-4", "query": "演示家庭 5 的 Nori 当时的散步记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "holdout", "relevant_source_ids": []}
+{"id": "fixture-home-5-grooming-1", "query": "演示家庭 5 的 Nori 最新梳毛是多少？", "query_type": "zh_fact", "split": "holdout", "relevant_source_ids": ["fixture-home-5-grooming"]}
+{"id": "fixture-home-5-grooming-2", "query": "What was Nori's latest grooming duration in Home 5?", "query_type": "en_fact", "split": "holdout", "relevant_source_ids": ["fixture-home-5-grooming"]}
+{"id": "fixture-home-5-grooming-3", "query": "Home 5 的 Nori，grooming duration 以 24 还是 25 为准？", "query_type": "conflicting_values", "split": "holdout", "relevant_source_ids": ["fixture-home-5-grooming"]}
+{"id": "fixture-home-5-grooming-4", "query": "演示家庭 5 的 Nori 当时的梳毛记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "holdout", "relevant_source_ids": []}
+{"id": "fixture-home-5-sleep-1", "query": "演示家庭 5 的 Nori 最新午睡是多少？", "query_type": "zh_fact", "split": "holdout", "relevant_source_ids": ["fixture-home-5-sleep"]}
+{"id": "fixture-home-5-sleep-2", "query": "What was Nori's latest nap duration in Home 5?", "query_type": "en_fact", "split": "holdout", "relevant_source_ids": ["fixture-home-5-sleep"]}
+{"id": "fixture-home-5-sleep-3", "query": "Home 5 的 Nori，nap duration 以 27 还是 28 为准？", "query_type": "conflicting_values", "split": "holdout", "relevant_source_ids": ["fixture-home-5-sleep"]}
+{"id": "fixture-home-5-sleep-4", "query": "演示家庭 5 的 Nori 当时的午睡记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "holdout", "relevant_source_ids": []}
+{"id": "fixture-home-5-inventory-1", "query": "演示家庭 5 的 Nori 最新湿粮库存是多少？", "query_type": "zh_fact", "split": "holdout", "relevant_source_ids": ["fixture-home-5-inventory"]}
+{"id": "fixture-home-5-inventory-2", "query": "What was Nori's latest wet food inventory in Home 5?", "query_type": "en_fact", "split": "holdout", "relevant_source_ids": ["fixture-home-5-inventory"]}
+{"id": "fixture-home-5-inventory-3", "query": "Home 5 的 Nori，wet food inventory 以 30 还是 31 为准？", "query_type": "conflicting_values", "split": "holdout", "relevant_source_ids": ["fixture-home-5-inventory"]}
+{"id": "fixture-home-5-inventory-4", "query": "演示家庭 5 的 Nori 当时的湿粮库存记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "holdout", "relevant_source_ids": []}
+{"id": "fixture-home-5-play-1", "query": "演示家庭 5 的 Nori 最新玩耍是多少？", "query_type": "zh_fact", "split": "holdout", "relevant_source_ids": ["fixture-home-5-play"]}
+{"id": "fixture-home-5-play-2", "query": "What was Nori's latest play duration in Home 5?", "query_type": "en_fact", "split": "holdout", "relevant_source_ids": ["fixture-home-5-play"]}
+{"id": "fixture-home-5-play-3", "query": "Home 5 的 Nori，play duration 以 33 还是 34 为准？", "query_type": "conflicting_values", "split": "holdout", "relevant_source_ids": ["fixture-home-5-play"]}
+{"id": "fixture-home-5-play-4", "query": "演示家庭 5 的 Nori 当时的玩耍记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "holdout", "relevant_source_ids": []}
+{"id": "fixture-home-5-travel-1", "query": "演示家庭 5 的 Nori 最新路程是多少？", "query_type": "zh_fact", "split": "holdout", "relevant_source_ids": ["fixture-home-5-travel"]}
+{"id": "fixture-home-5-travel-2", "query": "What was Nori's latest travel distance in Home 5?", "query_type": "en_fact", "split": "holdout", "relevant_source_ids": ["fixture-home-5-travel"]}
+{"id": "fixture-home-5-travel-3", "query": "Home 5 的 Nori，travel distance 以 36 还是 37 为准？", "query_type": "conflicting_values", "split": "holdout", "relevant_source_ids": ["fixture-home-5-travel"]}
+{"id": "fixture-home-5-travel-4", "query": "演示家庭 5 的 Nori 当时的路程记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "holdout", "relevant_source_ids": []}
+{"id": "fixture-home-5-litter-1", "query": "演示家庭 5 的 Nori 最新猫砂库存是多少？", "query_type": "zh_fact", "split": "holdout", "relevant_source_ids": ["fixture-home-5-litter"]}
+{"id": "fixture-home-5-litter-2", "query": "What was Nori's latest litter inventory in Home 5?", "query_type": "en_fact", "split": "holdout", "relevant_source_ids": ["fixture-home-5-litter"]}
+{"id": "fixture-home-5-litter-3", "query": "演示家庭 5 的 Nori 当时的猫砂库存记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "holdout", "relevant_source_ids": []}
+{"id": "fixture-home-5-litter-4", "query": "Who countersigned the litter inventory note for Nori in Home 5?", "query_type": "missing_en", "split": "holdout", "relevant_source_ids": []}
+{"id": "fixture-home-5-visit-1", "query": "演示家庭 5 的 Nori 最新候诊是多少？", "query_type": "zh_fact", "split": "holdout", "relevant_source_ids": ["fixture-home-5-visit"]}
+{"id": "fixture-home-5-visit-2", "query": "What was Nori's latest waiting time in Home 5?", "query_type": "en_fact", "split": "holdout", "relevant_source_ids": ["fixture-home-5-visit"]}
+{"id": "fixture-home-5-visit-3", "query": "演示家庭 5 的 Nori 当时的候诊记录有签字兽医的执照号码吗？", "query_type": "missing", "split": "holdout", "relevant_source_ids": []}
+{"id": "fixture-home-5-visit-4", "query": "Who countersigned the waiting time note for Nori in Home 5?", "query_type": "missing_en", "split": "holdout", "relevant_source_ids": []}

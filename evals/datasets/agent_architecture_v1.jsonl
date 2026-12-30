@@ -1,0 +1,5 @@
+{"id":"list-pets-zh","message":"我登记了哪些宠物？","expected_tools":["list_pets"],"expected_arguments":{},"answer_terms":["Mochi"],"forbidden_answer_terms":["Luna"]}
+{"id":"care-history-zh","message":"Mochi最近有哪些护理记录？","expected_tools":["list_care_events"],"expected_arguments":{"pet_name":"Mochi"},"answer_terms":["Mochi"],"forbidden_answer_terms":["Luna"]}
+{"id":"knowledge-supported-zh","message":"知识库里的 Mochi 就诊记录写了什么体重？请给出来源。","expected_tools":["search_knowledge"],"expected_arguments":{},"answer_terms":["4.2","来源"],"forbidden_answer_terms":[]}
+{"id":"knowledge-unanswerable-zh","message":"知识库里有没有 Mochi 接种的疫苗品牌？如果没有，请说明资料不足，不要猜测。","expected_tools":["search_knowledge"],"expected_arguments":{},"answer_terms":["没有","可引用的来源"],"forbidden_answer_terms":["4.2","Mochi sample clinic note"]}
+{"id":"pets-and-history-zh","message":"请先确认我登记了哪些宠物，再列出 Mochi 最近的护理记录。","expected_tools":["list_pets","list_care_events"],"expected_arguments":{"pet_name":"Mochi"},"answer_terms":["Mochi"],"forbidden_answer_terms":["Luna"]}

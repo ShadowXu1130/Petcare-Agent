@@ -1,0 +1,8 @@
+{
+  "id": "pet_health_report",
+  "title": "宠物健康报告",
+  "description": "用已保存的护理记录整理带日期范围的事实报告。",
+  "keywords": ["健康报告", "health report"],
+  "specialists": ["household", "workflow"],
+  "references": {"report_template": "references/report-template.md"}
+}

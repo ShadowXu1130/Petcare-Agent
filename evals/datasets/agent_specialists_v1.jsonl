@@ -1,0 +1,5 @@
+{"id":"household-pets","message":"我登记了哪些宠物？","expected_tools":["list_pets"],"answer_terms":["Mochi"],"forbidden_answer_terms":["Luna"]}
+{"id":"household-care","message":"列出 Mochi 最近的护理记录。","expected_tools":["list_care_events"],"expected_arguments":{"pet_name":"Mochi"},"answer_terms":["Mochi"],"forbidden_answer_terms":["Luna"]}
+{"id":"knowledge-weight","message":"知识库里的 Mochi 就诊记录写了什么体重？请注明来源。","expected_tools":["search_knowledge"],"answer_terms":["4.2","来源"]}
+{"id":"knowledge-missing","message":"知识库有没有 Mochi 接种的疫苗品牌？没有证据就说明无法确定。","expected_tools":["search_knowledge"],"answer_terms":["没有"],"forbidden_answer_terms":["4.2"]}
+{"id":"cross-weight-history","message":"结合 Mochi 最近的护理记录和知识库里的就诊记录，列出最近的护理事项和就诊记录中的体重，区分两个来源。","expected_tools":["list_care_events","search_knowledge"],"expected_arguments":{"pet_name":"Mochi"},"answer_terms":["4.2","Mochi"],"forbidden_answer_terms":["Luna"]}
