@@ -74,7 +74,7 @@ Compose initializes PostgreSQL with Alembic before starting the API and a separa
 | --- | --- |
 | `PETCARE_API_KEY` | The household credential used as `X-API-Key`. Keep the real value in `.env`. |
 | `GEMINI_API_KEY`, `MODEL_BASE_URL`, `MODEL_NAME` | Configure the model-backed Agent. The default connection uses Google's OpenAI-compatible endpoint; model profiles can select another supported adapter. |
-| `KNOWLEDGE_RETRIEVER`, `KNOWLEDGE_VECTOR_BACKEND`, `KNOWLEDGE_RERANKER` | Choose retrieval and reranking. BM25 is the local baseline and fallback; dense retrieval requires an embedding configuration. |
+| `KNOWLEDGE_RETRIEVER`, `KNOWLEDGE_VECTOR_BACKEND`, `KNOWLEDGE_RERANKER` | Choose retrieval and reranking. BM25 is the default and fallback. Optional vector retrieval uses the in-memory backend by default and requires an embedding model. |
 | `PETCARE_GOOGLE_CALENDAR_*`, `PETCARE_SMTP_*`, `PETCARE_AMAP_KEY` | Enable calendar, email, and clinic search as needed. |
 | `PETCARE_VAPID_*`, `PETCARE_REMINDER_WORKER_MODE` | Configure background push and choose embedded, external, or disabled worker mode. |
 

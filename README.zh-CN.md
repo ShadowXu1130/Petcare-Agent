@@ -74,7 +74,7 @@ Compose 先通过 Alembic 初始化 PostgreSQL，再启动 API 和独立提醒�
 | --- | --- |
 | `PETCARE_API_KEY` | 通过 `X-API-Key` 传入的家庭访问凭据，真实值保存在本地 `.env`。 |
 | `GEMINI_API_KEY`、`MODEL_BASE_URL`、`MODEL_NAME` | 配置模型对话。默认使用 Google 的 OpenAI 兼容端点，也可通过模型配置选用其他受支持的适配器。 |
-| `KNOWLEDGE_RETRIEVER`、`KNOWLEDGE_VECTOR_BACKEND`、`KNOWLEDGE_RERANKER` | 选择检索和重排策略。BM25 提供本地基线与回退，向量检索需要配置嵌入模型。 |
+| `KNOWLEDGE_RETRIEVER`、`KNOWLEDGE_VECTOR_BACKEND`、`KNOWLEDGE_RERANKER` | 选择检索和重排策略。默认使用 BM25，也可在向量检索不可用时回退到 BM25。可选的向量检索默认使用内存后端，需要配置嵌入模型。 |
 | `PETCARE_GOOGLE_CALENDAR_*`、`PETCARE_SMTP_*`、`PETCARE_AMAP_KEY` | 按需启用日历、邮件或诊所搜索。 |
 | `PETCARE_VAPID_*`、`PETCARE_REMINDER_WORKER_MODE` | 配置后台推送及内嵌、独立或禁用的提醒运行模式。 |
 
