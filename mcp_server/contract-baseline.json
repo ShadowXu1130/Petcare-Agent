@@ -115,6 +115,18 @@
   "get_knowledge_source": {
     "inputSchema": {
       "properties": {
+        "query": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Query"
+        },
         "source_id": {
           "title": "Source Id",
           "type": "string"
@@ -131,6 +143,35 @@
         "KnowledgeSearchHit": {
           "additionalProperties": false,
           "properties": {
+            "chunk_id": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Chunk Id"
+            },
+            "chunk_metadata": {
+              "additionalProperties": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "integer"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "title": "Chunk Metadata",
+              "type": "object"
+            },
             "citation": {
               "title": "Citation",
               "type": "string"
@@ -658,6 +699,20 @@
   "search_knowledge": {
     "inputSchema": {
       "properties": {
+        "hypothetical_passage": {
+          "anyOf": [
+            {
+              "maxLength": 600,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Hypothetical Passage"
+        },
         "limit": {
           "default": 5,
           "maximum": 20,
@@ -670,6 +725,38 @@
           "minLength": 1,
           "title": "Query",
           "type": "string"
+        },
+        "query_variants": {
+          "anyOf": [
+            {
+              "items": {
+                "maxLength": 500,
+                "minLength": 1,
+                "type": "string"
+              },
+              "maxItems": 2,
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Query Variants"
+        },
+        "source_id": {
+          "anyOf": [
+            {
+              "maxLength": 200,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Id"
         },
         "species": {
           "anyOf": [
@@ -694,6 +781,20 @@
           ],
           "default": null,
           "title": "Topic"
+        },
+        "trust_level": {
+          "anyOf": [
+            {
+              "maxLength": 100,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Trust Level"
         }
       },
       "required": [
@@ -707,6 +808,35 @@
         "KnowledgeSearchHit": {
           "additionalProperties": false,
           "properties": {
+            "chunk_id": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Chunk Id"
+            },
+            "chunk_metadata": {
+              "additionalProperties": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "integer"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "title": "Chunk Metadata",
+              "type": "object"
+            },
             "citation": {
               "title": "Citation",
               "type": "string"

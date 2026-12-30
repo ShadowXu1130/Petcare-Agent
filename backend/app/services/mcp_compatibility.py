@@ -28,6 +28,39 @@ _LOWER = {"minimum", "minLength", "minItems"}
 _UPPER = {"maximum", "maxLength", "maxItems"}
 
 
+def _validation_shape(schema):
+    """Ignore display annotations at schema nodes while preserving literal values."""
+    if not isinstance(schema, dict):
+        return schema
+    shape = {key: value for key, value in schema.items() if key not in _DISPLAY_FIELDS}
+    for key in (
+        "$defs",
+        "definitions",
+        "properties",
+        "patternProperties",
+        "dependentSchemas",
+    ):
+        if isinstance(children := shape.get(key), dict):
+            shape[key] = {
+                name: _validation_shape(child) for name, child in children.items()
+            }
+    for key in ("anyOf", "allOf", "oneOf", "prefixItems"):
+        if isinstance(children := shape.get(key), list):
+            shape[key] = [_validation_shape(child) for child in children]
+    for key in (
+        "items",
+        "additionalProperties",
+        "contains",
+        "not",
+        "if",
+        "then",
+        "else",
+    ):
+        if isinstance(child := shape.get(key), dict):
+            shape[key] = _validation_shape(child)
+    return shape
+
+
 def compare_schema(
     old: dict, new: dict, *, output: bool = False, path: str = "$"
 ) -> list[Change]:
@@ -36,6 +69,7 @@ def compare_schema(
     Nontrivial features and ambiguous interactions are reported for review rather
     than claimed compatible.
     """
+    old, new = _validation_shape(old), _validation_shape(new)
     changes = []
     for key in sorted((old.keys() | new.keys()) - _DISPLAY_FIELDS - _SHAPE_FIELDS):
         if old.get(key) != new.get(key):
